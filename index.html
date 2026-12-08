@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UMEED Care | Medical & Behavioral Health Billing Solutions</title>
+  <title>UMEED Care & Billing Solutions | Clinical-Led Medical & Behavioral Health RCM</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,29 +61,6 @@
     .bg-umeed-lavender { background-color: var(--umeed-lavender); }
     .bg-umeed-lavender-light { background-color: var(--umeed-lavender-light); }
     .border-umeed-lavender { border-color: var(--umeed-lavender); }
-
-    input[type="range"] {
-      -webkit-appearance: none;
-      appearance: none;
-      background: transparent;
-      cursor: pointer;
-    }
-    input[type="range"]::-webkit-slider-runnable-track {
-      background: rgba(255, 255, 255, 0.25);
-      height: 0.5rem;
-      border-radius: 9999px;
-    }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      margin-top: -6px;
-      background-color: #F15B71;
-      height: 1.25rem;
-      width: 1.25rem;
-      border-radius: 9999px;
-      border: 2px solid #ffffff;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-    }
   </style>
 </head>
 <body class="antialiased selection:bg-[#F15B71] selection:text-white">
@@ -93,472 +70,443 @@
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-4">
         <span class="inline-flex items-center gap-1.5">
-          <span class="w-2 h-2 rounded-full bg-umeed-pink animate-pulse"></span>
-          HIPAA &amp; BAA Compliant Revenue Cycle Partner
+          <span class="w-2 h-2 rounded-full bg-umeed-pink"></span>
+          Founded on 20+ Years of Clinical Experience
         </span>
         <span class="hidden md:inline text-white/40">|</span>
-        <span class="hidden md:inline text-white/90">Timonium, MD &bull; Serving Practices Nationwide</span>
+        <span class="hidden md:inline text-white/90">Timonium, Maryland &bull; Serving Practices Nationwide</span>
       </div>
       <div class="flex items-center gap-4 font-medium">
         <a href="tel:4432027736" class="hover:text-[#F15B71] transition">443-202-7736</a>
         <span class="text-white/40">|</span>
-        <a href="mailto:Info@umeedhealing.com" class="hover:text-[#F15B71] transition">Info@umeedhealing.com</a>
+        <a href="mailto:info@umid-care.com" class="hover:text-[#F15B71] transition">info@umid-care.com</a>
       </div>
     </div>
   </div>
 
-  <!-- Main Navigation -->
+  <!-- Main Navigation with Services Dropdown -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E1CFDD]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
+      <a href="#" class="flex items-center gap-3">
         <img src="UC Logo.png" alt="UMEED Care Billing Solutions" class="h-14 w-auto object-contain" />
-        <div class="hidden sm:block">
+        <div>
           <span class="font-title text-2xl text-umeed-purple block leading-none">UMEED CARE</span>
-          <span class="font-accent text-sm text-umeed-pink block">Billing Solutions</span>
+          <span class="font-accent text-sm text-umeed-purple block">Billing Solutions</span>
         </div>
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700">
-        <a href="#services" class="hover:text-[#7D1F6C] transition">Services</a>
-        <a href="#behavioral-health" class="hover:text-[#7D1F6C] transition">Behavioral Health</a>
-        <a href="#ehr" class="hover:text-[#7D1F6C] transition">EHR Integrations</a>
-        <a href="#roi-calculator" class="hover:text-[#7D1F6C] transition">ROI Calculator</a>
-        <a href="#process" class="hover:text-[#7D1F6C] transition">How It Works</a>
-        <a href="#faq" class="hover:text-[#7D1F6C] transition">FAQs</a>
+        <a href="#about" class="hover:text-[#7D1F6C] transition">About Us</a>
+
+        <!-- Services Dropdown -->
+        <div class="relative group py-6">
+          <a href="#services" class="inline-flex items-center gap-1 hover:text-[#7D1F6C] transition">
+            Services
+            <svg class="w-4 h-4 text-umeed-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <div class="absolute left-0 top-full w-60 bg-white rounded-2xl shadow-xl border border-[#E1CFDD] py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+            <a href="#service-office" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Office Management</a>
+            <a href="#service-billing" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Billing Management</a>
+            <a href="#service-coding" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Medical Coding</a>
+            <a href="#service-reporting" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Reporting &amp; Analytics</a>
+          </div>
+        </div>
+
+        <a href="#platform-transition" class="hover:text-[#7D1F6C] transition">Platform Transition</a>
+        <a href="#rates" class="hover:text-[#7D1F6C] transition">Competitive Rates</a>
+        <a href="#team" class="hover:text-[#7D1F6C] transition">Team</a>
+        <a href="#contact" class="hover:text-[#7D1F6C] transition">Contact Us</a>
       </nav>
 
       <div class="flex items-center gap-3">
-        <button onclick="openAuditModal()" class="bg-umeed-pink hover:bg-umeed-pink-dark text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-[#F15B71]/25 transition transform hover:-translate-y-0.5">
-          Free Practice Audit
-        </button>
+        <a href="#contact" class="bg-umeed-pink hover:bg-umeed-pink-dark text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-[#F15B71]/25 transition">
+          Request Consultation
+        </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden bg-gradient-to-br from-[#f8f2f6] via-[#E1CFDD]/45 to-white pt-14 pb-20 lg:pt-20 lg:pb-28">
+  <!-- Hero Section (Supports Static Image, GIF, or Video Banner) -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#f8f2f6] via-[#E1CFDD]/45 to-white pt-14 pb-20 lg:pt-20 lg:pb-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 bg-white border border-[#E1CFDD] px-4 py-1.5 rounded-full shadow-sm">
-            <span class="w-2.5 h-2.5 rounded-full bg-umeed-pink"></span>
-            <span class="font-accent text-base text-umeed-purple">Provider-Led Medical &amp; Behavioral Health RCM</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-umeed-purple"></span>
+            <span class="font-accent text-base text-umeed-purple">20+ Years of Clinical Perspective &bull; Timonium, MD</span>
           </div>
 
           <h1 class="font-title text-4xl sm:text-5xl lg:text-6xl text-umeed-purple leading-tight">
-            MAXIMIZE COLLECTIONS. ELIMINATE CLAIM DENIALS.
+            BILLING SOLUTIONS BUILT BY CLINICIANS WHO UNDERSTAND YOUR PRACTICE.
           </h1>
 
           <p class="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl">
-            End-to-end medical billing, credentialing, and revenue cycle management built for outpatient clinics and behavioral health practices. Focus on patient care while our certified billing specialists recover every dollar you earn.
+            Unlike generic billing vendors, <strong>UMEED Care and Billing Solutions</strong> was born out of over 20 years of real-world clinical practice ownership in Timonium, Maryland. We streamline credentialing, denial management, coding, and daily revenue operations with competitive rates.
           </p>
 
-          <!-- Trust Pills -->
-          <div class="grid sm:grid-cols-3 gap-3 pt-1">
-            <div class="bg-white/90 border border-[#E1CFDD] rounded-xl p-3.5 shadow-sm">
-              <div class="text-umeed-pink font-bold text-sm">$0 Upfront Cost</div>
-              <div class="text-xs text-gray-600 mt-0.5">Paid only on collected claims</div>
-            </div>
-            <div class="bg-white/90 border border-[#E1CFDD] rounded-xl p-3.5 shadow-sm">
-              <div class="text-umeed-purple font-bold text-sm">HIPAA &amp; BAA Secure</div>
-              <div class="text-xs text-gray-600 mt-0.5">Executed before any PHI review</div>
-            </div>
-            <div class="bg-white/90 border border-[#E1CFDD] rounded-xl p-3.5 shadow-sm">
-              <div class="text-umeed-pink font-bold text-sm">No EHR Migration</div>
-              <div class="text-xs text-gray-600 mt-0.5">We work inside your current EHR</div>
-            </div>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-4 pt-3">
-            <button onclick="openAuditModal()" class="bg-umeed-purple hover:bg-umeed-purple-dark text-white font-semibold px-7 py-4 rounded-full shadow-lg shadow-[#7D1F6C]/25 transition transform hover:-translate-y-0.5">
-              Get My Free 10-Point Audit &rarr;
-            </button>
-            <a href="tel:4432027736" class="bg-white hover:bg-[#f8f2f6] text-umeed-purple border-2 border-[#7D1F6C] font-semibold px-6 py-3.5 rounded-full transition">
-              Call 443-202-7736
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#contact" class="bg-umeed-purple hover:bg-umeed-purple-dark text-white font-semibold px-7 py-4 rounded-full shadow-lg shadow-[#7D1F6C]/25 transition">
+              Schedule a Consultation &rarr;
+            </a>
+            <a href="#services" class="bg-white hover:bg-[#f8f2f6] text-umeed-purple border-2 border-[#7D1F6C] font-semibold px-6 py-3.5 rounded-full transition">
+              Explore Our Services
             </a>
           </div>
         </div>
 
-        <!-- Hero Right Card: Performance Snapshot -->
+        <!-- Hero Right Visual Container (Ready for Static Banner, GIF, or Video) -->
         <div class="lg:col-span-5">
-          <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-xl p-7 sm:p-8 relative">
-            <div class="absolute -top-3.5 right-6 bg-umeed-pink text-white text-xs font-semibold px-4 py-1 rounded-full shadow">
-              Proven RCM Benchmarks
-            </div>
-            <div class="flex items-center gap-3 pb-5 border-b border-[#E1CFDD]">
+          <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-xl p-7 sm:p-8 space-y-5">
+            <div class="flex items-center gap-3 pb-4 border-b border-[#E1CFDD]">
               <img src="UC Logo.png" alt="UMEED Care" class="h-12 w-auto" />
               <div>
-                <h2 class="font-title text-xl text-umeed-purple">REVENUE HEALTH SNAPSHOT</h2>
-                <p class="font-accent text-sm text-umeed-pink">Built for clinical accuracy &amp; speed</p>
+                <h2 class="font-title text-xl text-umeed-purple">WHY UMEED CARE</h2>
+                <p class="font-accent text-sm text-umeed-purple">Clinical roots &bull; Local accountability</p>
               </div>
             </div>
 
-            <div class="grid grid-cols-2 gap-4 my-6">
-              <div class="bg-umeed-lavender-light rounded-2xl p-4 border border-[#E1CFDD]">
-                <div class="font-title text-3xl text-umeed-purple">98.5%</div>
-                <div class="text-xs font-medium text-gray-700 mt-1">First-Pass Clean Claim Rate</div>
-              </div>
-              <div class="bg-umeed-lavender-light rounded-2xl p-4 border border-[#E1CFDD]">
-                <div class="font-title text-3xl text-umeed-pink">&lt;14 Days</div>
-                <div class="text-xs font-medium text-gray-700 mt-1">Avg. Insurance Turnaround</div>
-              </div>
-              <div class="bg-umeed-lavender-light rounded-2xl p-4 border border-[#E1CFDD]">
-                <div class="font-title text-3xl text-umeed-pink">Up to 30%</div>
-                <div class="text-xs font-medium text-gray-700 mt-1">Net Collections Increase</div>
-              </div>
-              <div class="bg-umeed-lavender-light rounded-2xl p-4 border border-[#E1CFDD]">
-                <div class="font-title text-3xl text-umeed-purple">45%</div>
-                <div class="text-xs font-medium text-gray-700 mt-1">Reduction in 90+ Day A/R</div>
-              </div>
-            </div>
-
-            <div class="bg-[#7D1F6C] text-white rounded-2xl p-4 flex items-center justify-between gap-4">
-              <div>
-                <div class="text-xs uppercase tracking-wider text-[#E1CFDD]">Stop Revenue Leakage</div>
-                <div class="text-sm font-semibold mt-0.5">Find unpaid claims in 48 hours</div>
-              </div>
-              <button onclick="openAuditModal()" class="bg-umeed-pink hover:bg-umeed-pink-dark text-white text-xs font-semibold px-4 py-2.5 rounded-full shrink-0 transition">
-                Start Audit
-              </button>
-            </div>
+            <ul class="space-y-3.5 text-sm text-gray-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+                <span><strong>20+ Years Clinical Leadership:</strong> Built by active practice owners who understand payer rules inside out.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+                <span><strong>End-to-End Credentialing &amp; Denials:</strong> Dedicated specialists resolving payer enrollment and denied claims fast.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+                <span><strong>Independent Practice Transition:</strong> Step-by-step guidance for clinicians leaving Headway, BetterHelp &amp; InGrowth.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+                <span><strong>Competitive Rates:</strong> Transparent, flexible partnerships tailored to your practice size.</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Core Services Grid -->
+  <!-- Core Services (Matching Dropdown: Office Mgmt, Billing Mgmt, Coding, Reporting) -->
   <section id="services" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
-        <span class="font-accent text-xl text-umeed-pink block mb-1">End-to-End Revenue Cycle Management</span>
-        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">COMPLETE BILLING &amp; RCM SERVICES</h2>
+        <span class="font-accent text-xl text-umeed-pink block mb-1">Comprehensive Practice Support</span>
+        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">CORE BILLING &amp; PRACTICE SERVICES</h2>
         <p class="text-gray-600 text-sm sm:text-base mt-3">
-          Every stage of your revenue cycle managed under one roof—from pre-visit insurance verification to aggressive denial appeals and weekly KPI reporting.
+          Four integrated pillars designed to remove administrative friction and protect your practice's revenue cycle.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-        <!-- Card 1 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-purple text-white font-title text-xl flex items-center justify-center mb-5">01</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">MEDICAL &amp; THERAPY BILLING</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div id="service-office" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">01</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">OFFICE MANAGEMENT</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Front-end administrative workflows, patient eligibility verification, benefit checks, and prior authorization coordination before every appointment.
+          </p>
+        </div>
+
+        <div id="service-billing" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">02</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">BILLING MANAGEMENT</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Clean electronic claim submission, ERA/EOB payment posting, patient statement management, and proactive accounts receivable follow-up.
+          </p>
+        </div>
+
+        <div id="service-coding" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">03</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">CODING</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Accurate ICD-10 and CPT coding reviews, telehealth place-of-service compliance, and modifier validation to prevent undercoding and payer audits.
+          </p>
+        </div>
+
+        <div id="service-reporting" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">04</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">REPORTING</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Clear, transparent financial reporting covering net collections, aging A/R buckets, payer reimbursement trends, and claim turnaround times.
+          </p>
+        </div>
+      </div>
+
+      <!-- Highlight Spotlights: Credentialing & Denial Management -->
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="rounded-3xl border-2 border-[#7D1F6C] bg-white p-8 shadow-sm">
+          <span class="inline-block bg-umeed-lavender text-umeed-purple text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">PROVIDER CREDENTIALING &amp; CAQH ENROLLMENT</h3>
           <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Daily claim scrubbing, electronic submission, payment posting, and secondary billing to accelerate cash flow.
+            Getting paneled with commercial insurers, Medicare, and Medicaid shouldn't delay your practice launch. Our credentialing specialists manage your CAQH profile, payer applications, and re-attestations from start to approval.
           </p>
           <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; 24-hour claim submission turnaround</li>
-            <li>&bull; Commercial, Medicare &amp; Medicaid claims</li>
-            <li>&bull; Transparent patient statement management</li>
+            <li>&bull; Individual &amp; group practice payer enrollment</li>
+            <li>&bull; CAQH setup, document uploads &amp; 120-day attestations</li>
+            <li>&bull; Ongoing tracking until active in-network status</li>
           </ul>
         </div>
 
-        <!-- Card 2 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-pink text-white font-title text-xl flex items-center justify-center mb-5">02</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">ICD-10 &amp; CPT CODING</h3>
+        <div class="rounded-3xl border-2 border-[#F15B71] bg-white p-8 shadow-sm">
+          <span class="inline-block bg-[#F15B71]/15 text-umeed-pink text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">DENIAL MANAGEMENT &amp; A/R RECOVERY</h3>
           <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Certified medical coders audit documentation against current payer rules to prevent undercoding and audit triggers.
+            Denied claims shouldn't be written off as lost income. We audit every rejection code, correct modifier or coding discrepancies, submit formal payer appeals, and recover stalled reimbursements.
           </p>
           <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; Accurate E/M &amp; psychotherapy time coding</li>
-            <li>&bull; Telehealth POS &amp; modifier compliance</li>
-            <li>&bull; NCCI edits &amp; payer-specific rule checks</li>
-          </ul>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-purple text-white font-title text-xl flex items-center justify-center mb-5">03</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">CREDENTIALING &amp; ENROLLMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Fast-track payer enrollment and CAQH management so new clinicians are approved to bill in-network sooner.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; CAQH profile creation &amp; quarterly attestations</li>
-            <li>&bull; Commercial, Medicare PECOS &amp; Medicaid enrollment</li>
-            <li>&bull; Proactive re-credentialing tracking</li>
-          </ul>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-pink text-white font-title text-xl flex items-center justify-center mb-5">04</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">DENIAL &amp; A/R RECOVERY</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Dedicated A/R specialists investigate root causes, correct rejected claims, and appeal underpayments aggressively.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; 48-hour denial root-cause resolution</li>
-            <li>&bull; Old A/R cleanup (60 / 90 / 120+ days)</li>
-            <li>&bull; Direct insurance payer follow-ups</li>
-          </ul>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-purple text-white font-title text-xl flex items-center justify-center mb-5">05</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">ELIGIBILITY &amp; PRIOR AUTH</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Verify active coverage, deductibles, copays, and authorization requirements before the patient steps in.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; Pre-visit benefits &amp; out-of-network checks</li>
-            <li>&bull; Prior authorization submission &amp; tracking</li>
-            <li>&bull; Eliminates front-desk eligibility surprises</li>
-          </ul>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/50 p-7 hover:shadow-lg hover:border-[#7D1F6C] transition">
-          <div class="w-11 h-11 rounded-xl bg-umeed-pink text-white font-title text-xl flex items-center justify-center mb-5">06</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">WEEKLY KPI &amp; A/R ANALYTICS</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
-            Full financial visibility with clear, easy-to-read weekly dashboards showing collections, denials, and payer trends.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; Weekly executive collection summaries</li>
-            <li>&bull; Aging A/R &amp; payer reimbursement breakdowns</li>
-            <li>&bull; Dedicated account manager review calls</li>
+            <li>&bull; Root-cause analysis to prevent repeat denials</li>
+            <li>&bull; Timely corrected claims &amp; formal appeals</li>
+            <li>&bull; Focused cleanup on 60 / 90 / 120+ day unpaid claims</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Behavioral Health & Specialty Spotlight -->
-  <section id="behavioral-health" class="py-20 bg-umeed-lavender/45 border-y border-[#E1CFDD]">
+  <!-- Platform Transition Consultation Section (Headway, BetterHelp, InGrowth Therapy) -->
+  <section id="platform-transition" class="py-20 bg-umeed-lavender/45 border-y border-[#E1CFDD]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-lg p-8 sm:p-12 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="font-accent text-xl text-umeed-pink block">Practice Independence Consultation</span>
+          <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple leading-tight">
+            TRANSITIONING AWAY FROM HEADWAY, BETTERHELP, OR INGROWTH THERAPY?
+          </h2>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Third-party marketplaces are an easy starting point, but they often limit your reimbursement rates, brand ownership, and long-term growth. <strong>UMEED Care</strong> provides hands-on consultation and full billing infrastructure to help therapists and group practices transition smoothly into independent insurance billing.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-3 pt-2 text-xs font-medium text-gray-700">
+            <div class="bg-umeed-lavender-light rounded-xl p-3.5 border border-[#E1CFDD]">
+              &bull; Step-by-step independent paneling roadmap
+            </div>
+            <div class="bg-umeed-lavender-light rounded-xl p-3.5 border border-[#E1CFDD]">
+              &bull; Zero disruption to active client sessions
+            </div>
+            <div class="bg-umeed-lavender-light rounded-xl p-3.5 border border-[#E1CFDD]">
+              &bull; Direct payer contracts under your own TIN/NPI
+            </div>
+            <div class="bg-umeed-lavender-light rounded-xl p-3.5 border border-[#E1CFDD]">
+              &bull; Full billing, coding &amp; A/R team behind you
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-umeed-purple text-white rounded-2xl p-7 space-y-4">
+          <h3 class="font-title text-2xl">BOOK A TRANSITION CONSULTATION</h3>
+          <p class="text-xs text-[#E1CFDD] leading-relaxed">
+            Speak directly with our billing and credentialing consultants about moving your caseload off third-party platforms onto your own independent practice infrastructure.
+          </p>
+          <a href="#contact" class="inline-block w-full text-center bg-umeed-pink hover:bg-umeed-pink-dark text-white font-semibold py-3.5 rounded-full transition">
+            Talk to Our Transition Team &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Competitive Rates Section (No Specific Percentages) -->
+  <section id="rates" class="py-16 bg-umeed-purple text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+      <span class="font-accent text-2xl text-[#F15B71] block">Aligned With Your Growth</span>
+      <h2 class="font-title text-3xl sm:text-5xl">COMPETITIVE RATES TAILORED TO YOUR PRACTICE</h2>
+      <p class="text-[#E1CFDD] text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+        Every healthcare practice has unique claim volumes, payer mixes, and administrative needs. Instead of rigid one-size-fits-all tiers, UMEED Care offers <strong>competitive rates</strong> structured transparently around your specialty and operational goals—so you keep more of what you earn.
+      </p>
+      <div class="pt-2">
+        <a href="#contact" class="inline-block bg-white text-umeed-purple hover:bg-[#f8f2f6] font-semibold px-8 py-3.5 rounded-full shadow-lg transition">
+          Request a Custom Proposal &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us & Global Clinical Extension -->
+  <section id="about" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-6 space-y-5">
-          <span class="font-accent text-xl text-umeed-pink block">Our Signature Clinical Edge</span>
-          <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple leading-tight">
-            SPECIALIZED BEHAVIORAL &amp; MENTAL HEALTH BILLING
-          </h2>
-          <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
-            Generic medical billing agencies often stumble on mental health parity rules, telehealth modifiers, and multi-clinician supervision billing. Backed by real clinical practice leadership, <strong>UMEED Care</strong> understands behavioral health workflows inside out.
+          <span class="font-accent text-xl text-umeed-pink block">Our Story &amp; Footprint</span>
+          <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">ROOTED IN 20+ YEARS OF CLINICAL CARE</h2>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Headquartered in <strong>Timonium, Maryland</strong>, UMEED Care and Billing Solutions was created as an extension of our established clinical practice to solve the exact reimbursement, credentialing, and administrative hurdles providers face every day.
           </p>
-
-          <div class="grid sm:grid-cols-2 gap-4 pt-2">
-            <div class="bg-white rounded-xl p-4 border border-[#E1CFDD] shadow-sm">
-              <div class="font-semibold text-umeed-purple text-sm">Therapy &amp; Psychiatry CPTs</div>
-              <p class="text-xs text-gray-600 mt-1">90791, 90832–90837, 90846/90847 family therapy, group sessions, and E/M add-ons.</p>
-            </div>
-            <div class="bg-white rounded-xl p-4 border border-[#E1CFDD] shadow-sm">
-              <div class="font-semibold text-umeed-purple text-sm">Telehealth &amp; Parity Rules</div>
-              <p class="text-xs text-gray-600 mt-1">Accurate POS 02/10 and modifiers (95, GT) across commercial payers, Medicare &amp; Medicaid.</p>
-            </div>
-            <div class="bg-white rounded-xl p-4 border border-[#E1CFDD] shadow-sm">
-              <div class="font-semibold text-umeed-purple text-sm">Supervisee &amp; Group Billing</div>
-              <p class="text-xs text-gray-600 mt-1">Seamless rendering vs. supervising provider billing for LGPC, LMSW, and associate clinicians.</p>
-            </div>
-            <div class="bg-white rounded-xl p-4 border border-[#E1CFDD] shadow-sm">
-              <div class="font-semibold text-umeed-purple text-sm">Multi-Specialty Support</div>
-              <p class="text-xs text-gray-600 mt-1">Also supporting Primary Care, Internal Medicine, Urgent Care, Pediatrics &amp; Rehab clinics.</p>
-            </div>
-          </div>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Beyond supporting healthcare providers across the United States, our organization is also expanding its clinical care mission internationally—operating as <strong>Umid Care in Pakistan</strong> to deliver accessible, high-standard clinical support.
+          </p>
         </div>
 
-        <div class="lg:col-span-6">
-          <div class="bg-white rounded-3xl p-8 border border-[#E1CFDD] shadow-lg">
-            <h3 class="font-title text-2xl text-umeed-purple mb-2">SPECIALTIES WE SERVE</h3>
-            <p class="font-accent text-base text-umeed-pink mb-6">Tailored payer rules for every clinical niche</p>
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-semibold text-umeed-purple">
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Behavioral Health</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Psychiatry &amp; Therapy</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Primary Care</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Internal Medicine</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Pediatrics</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Urgent Care</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Cardiology</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Physical Therapy</div>
-              <div class="bg-umeed-lavender-light border border-[#E1CFDD] rounded-xl px-3.5 py-3 text-center">Dermatology</div>
-            </div>
+        <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
+          <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+            <div class="font-title text-xl text-umeed-purple mb-2">US HEADQUARTERS</div>
+            <p class="text-sm font-semibold text-gray-800">Timonium, Maryland</p>
+            <p class="text-xs text-gray-600 mt-2 leading-relaxed">
+              Local US presence serving behavioral health clinics, solo practitioners, and outpatient medical practices nationwide.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
+            <div class="font-title text-xl text-umeed-purple mb-2">GLOBAL EXTENSION</div>
+            <p class="text-sm font-semibold text-gray-800">Umid Care (Pakistan)</p>
+            <p class="text-xs text-gray-600 mt-2 leading-relaxed">
+              Extending our clinical care commitment and dedicated operational excellence across international communities.
+            </p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EHR Integration Showcase -->
-  <section id="ehr" class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <span class="font-accent text-xl text-umeed-pink block mb-1">Zero Software Disruption</span>
-      <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">WE WORK INSIDE THE EHR YOU ALREADY USE</h2>
-      <p class="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto mt-3 mb-10">
-        No new software to buy, no data migration headaches, and zero downtime for your front desk. Our billers log securely into your existing platform.
-      </p>
-
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">SimplePractice</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">TherapyNotes</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">athenahealth</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">eClinicalWorks</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">Kareo / Tebra</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">AdvancedMD</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">CollaborateMD</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">Valant EHR</div>
-        <div class="border border-[#E1CFDD] bg-umeed-lavender-light/40 rounded-2xl py-5 px-4 font-semibold text-umeed-purple text-sm">Greenway Health</div>
-        <div class="border border-[#7D1F6C] bg-umeed-purple text-white rounded-2xl py-5 px-4 font-semibold text-sm">+ Any Custom EHR</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive ROI Savings Calculator -->
-  <section id="roi-calculator" class="py-20 bg-umeed-purple text-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="font-accent text-xl text-[#F15B71] block mb-1">Transparent Performance Pricing</span>
-        <h2 class="font-title text-3xl sm:text-4xl text-white">CALCULATE YOUR ANNUAL BILLING SAVINGS</h2>
-        <p class="text-[#E1CFDD] text-sm sm:text-base mt-3">
-          Slide to your practice's estimated monthly insurance collections to compare full-time in-house billing overhead against UMEED Care's performance-based model.
+  <!-- Team Section: CEO Message + Executive & Billing Department Roster -->
+  <section id="team" class="py-20 bg-umeed-lavender-light border-t border-[#E1CFDD]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="font-accent text-xl text-umeed-pink block mb-1">Leadership &amp; Operations</span>
+        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">MEET THE UMEED CARE TEAM</h2>
+        <p class="text-gray-600 text-sm mt-2">
+          Combining clinical leadership with dedicated financial, technology, credentialing, and billing specialists.
         </p>
       </div>
 
-      <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-10">
-        <div class="mb-8">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <label for="collectionsSlider" class="text-sm font-medium text-[#E1CFDD]">Estimated Monthly Collections:</label>
-            <span id="monthlyCollectionsDisplay" class="font-title text-3xl sm:text-4xl text-[#F15B71]">$100,000 / mo</span>
+      <!-- CEO Message & Bio Feature -->
+      <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-md p-8 sm:p-10 mb-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-3 text-center">
+            <div class="w-40 h-40 mx-auto rounded-full bg-umeed-lavender border-4 border-[#7D1F6C] flex items-center justify-center text-umeed-purple font-title text-2xl">
+              CEO PHOTO
+            </div>
+            <h3 class="font-title text-xl text-umeed-purple mt-4">DR. MISBHA E. QURESHI</h3>
+            <p class="font-accent text-base text-umeed-pink">Chief Executive Officer</p>
           </div>
-          <input id="collectionsSlider" type="range" min="30000" max="500000" step="10000" value="100000" class="w-full" />
-          <div class="flex justify-between text-xs text-[#E1CFDD]/80 mt-2">
-            <span>$30k/mo</span>
-            <span>$150k/mo</span>
-            <span>$300k/mo</span>
-            <span>$500k/mo</span>
-          </div>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
-            <div class="text-xs uppercase tracking-wider text-[#E1CFDD]">In-House Billing Cost</div>
-            <div id="inHouseCostDisplay" class="font-title text-3xl text-white mt-2">$91,200 / yr</div>
-            <p class="text-xs text-[#E1CFDD]/80 mt-2">Includes full-time biller salary, payroll taxes, benefits, training &amp; clearinghouse fees.</p>
-          </div>
-
-          <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
-            <div class="text-xs uppercase tracking-wider text-[#E1CFDD]">UMEED Care Est. Cost</div>
-            <div id="umeedCostDisplay" class="font-title text-3xl text-white mt-2">$48,000 / yr</div>
-            <p class="text-xs text-[#E1CFDD]/80 mt-2">Performance-based percentage of collected revenue. $0 setup fee &amp; free denial appeals.</p>
-          </div>
-
-          <div class="bg-umeed-pink rounded-2xl p-6 shadow-xl">
-            <div class="text-xs uppercase tracking-wider text-white/90 font-semibold">Estimated Annual Savings</div>
-            <div id="annualSavingsDisplay" class="font-title text-4xl text-white mt-2">$43,200 / yr</div>
-            <p class="text-xs text-white/95 mt-2">Direct bottom-line savings—before counting recovered denied claims.</p>
+          <div class="lg:col-span-9 space-y-3">
+            <span class="inline-block bg-umeed-lavender text-umeed-purple text-xs font-semibold px-3 py-1 rounded-full">CEO Message &amp; Clinical Background</span>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              Dr. Misbha E. Qureshi brings over <strong>20 years of clinical and practice-ownership experience</strong> to UMEED Care Billing Solutions. She earned her B.S. in Family Studies and B.A. in Criminology/Criminal Justice from the University of Maryland, College Park (2006), followed by her Master’s and Doctoral degrees in Couple and Family Therapy from Drexel University (2017).
+            </p>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              As Owner and CEO of UMEED Center for Healing Relationships, LLC in Timonium, Maryland, Dr. Qureshi has navigated credentialing, payer compliance, and reimbursement challenges firsthand—inspiring her to build a transparent, clinician-centered billing partner that lets providers focus fully on patient care.
+            </p>
           </div>
         </div>
+      </div>
 
-        <div class="text-center mt-8">
-          <button onclick="openAuditModal()" class="bg-white text-umeed-purple hover:bg-[#f8f2f6] font-semibold px-8 py-3.5 rounded-full shadow-lg transition">
-            Lock In Your Custom Rate Quote &rarr;
+      <!-- Executive & Departmental Roster (8 Members) -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">JQ</div>
+          <h4 class="font-title text-lg text-umeed-purple">JUNAID RAZAQ QURESHI</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Chief Financial Officer</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">WA</div>
+          <h4 class="font-title text-lg text-umeed-purple">WASSAM ABBASI</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Chief Operational Officer</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">CTO</div>
+          <h4 class="font-title text-lg text-umeed-purple">NISAR</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Chief Technology Officer</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">BC</div>
+          <h4 class="font-title text-lg text-umeed-purple">HAMAD</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Billing Consultant</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">DR</div>
+          <h4 class="font-title text-lg text-umeed-purple">DANISH RAFIQUE</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Credentialing Specialist</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">SI</div>
+          <h4 class="font-title text-lg text-umeed-purple">SANWAL IRSHAD</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Senior Billing Specialist</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
+          <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">TQ</div>
+          <h4 class="font-title text-lg text-umeed-purple">TUBA QURESHI</h4>
+          <p class="text-xs font-semibold text-umeed-pink mt-0.5">Billing Specialist</p>
+          <p class="text-xs text-gray-500 mt-2">Bio &amp; headshot coming soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="py-20 bg-white border-t border-[#E1CFDD]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 space-y-5">
+        <span class="font-accent text-xl text-umeed-pink block">Get In Touch</span>
+        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">START A CONVERSATION WITH OUR TEAM</h2>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Whether you are launching a new private practice, transitioning off Headway or BetterHelp, or looking to streamline billing and credentialing, our Timonium team is ready to help.
+        </p>
+        <div class="space-y-3 text-sm text-gray-700 pt-2">
+          <div><strong class="text-umeed-purple">Location:</strong> Timonium, Maryland</div>
+          <div><strong class="text-umeed-purple">Email:</strong> <a href="mailto:info@umid-care.com" class="hover:text-[#F15B71]">info@umid-care.com</a></div>
+          <div><strong class="text-umeed-purple">Phone:</strong> <a href="tel:4432027736" class="hover:text-[#F15B71]">443-202-7736</a></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-umeed-lavender-light/60 rounded-3xl border border-[#E1CFDD] p-7 sm:p-9">
+        <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Full Name *</label>
+              <input type="text" required placeholder="Dr. Jane Smith" class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Practice / Clinic Name *</label>
+              <input type="text" required placeholder="Practice Name" class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Email Address *</label>
+              <input type="email" required placeholder="you@practice.com" class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-700 mb-1">Phone Number *</label>
+              <input type="tel" required placeholder="(443) 555-0199" class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Area of Interest *</label>
+            <select class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]">
+              <option>Full Billing &amp; Office Management</option>
+              <option>Provider Credentialing &amp; CAQH Enrollment</option>
+              <option>Denial Management &amp; A/R Recovery</option>
+              <option>Transitioning Away from Headway / BetterHelp / InGrowth</option>
+              <option>Competitive Rates Quote</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-gray-700 mb-1">Message (Please do not include patient PHI)</label>
+            <textarea rows="3" placeholder="Tell us briefly about your specialty and goals..." class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-umeed-purple hover:bg-umeed-purple-dark text-white font-semibold py-3.5 rounded-full shadow-md transition">
+            Send Inquiry to UMEED Care &rarr;
           </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3-Step Onboarding Process -->
-  <section id="process" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14">
-        <span class="font-accent text-xl text-umeed-pink block mb-1">Risk-Free Transition</span>
-        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">HOW UMEED CARE ONBOARDING WORKS</h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="relative rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-8">
-          <span class="inline-block bg-umeed-purple text-white font-title text-lg px-4 py-1 rounded-full mb-4">STEP 1</span>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">FREE 10-POINT PRACTICE AUDIT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
-            We execute a mutual HIPAA BAA and review 30 days of recent claims and A/R aging to uncover unpaid revenue and coding gaps—with zero obligation.
+          <p id="contactNotice" class="hidden text-xs text-center font-semibold text-umeed-purple pt-2">
+            Thank you! Your message has been routed to info@umid-care.com. Our team will follow up shortly.
           </p>
-        </div>
-
-        <div class="relative rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-8">
-          <span class="inline-block bg-umeed-pink text-white font-title text-lg px-4 py-1 rounded-full mb-4">STEP 2</span>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">SEAMLESS EHR CONNECTION</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
-            Our onboarding team connects directly to your existing EHR and clearinghouse within 48–72 hours without interrupting your clinical schedule.
-          </p>
-        </div>
-
-        <div class="relative rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-8">
-          <span class="inline-block bg-umeed-purple text-white font-title text-lg px-4 py-1 rounded-full mb-4">STEP 3</span>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">CLEAN CLAIMS &amp; WEEKLY REPORTS</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
-            We scrub, submit, post payments, appeal denials, and deliver clear weekly KPI reports with a dedicated UMEED Care account manager.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section id="faq" class="py-20 bg-umeed-lavender-light border-t border-[#E1CFDD]">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-12">
-        <span class="font-accent text-xl text-umeed-pink block mb-1">Answers for Practice Owners</span>
-        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">FREQUENTLY ASKED QUESTIONS</h2>
-      </div>
-
-      <div class="space-y-4">
-        <details class="group bg-white rounded-2xl border border-[#E1CFDD] p-6 open:shadow-md transition" open>
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-umeed-purple list-none">
-            <span>Do we have to switch our EHR or practice management software?</span>
-            <span class="text-umeed-pink text-xl font-bold group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-sm text-gray-600 mt-3 leading-relaxed">
-            No. UMEED Care works directly inside your existing EHR (such as SimplePractice, TherapyNotes, athenahealth, eClinicalWorks, or Kareo). Your clinicians keep their exact workflow while we handle all billing operations behind the scenes.
-          </p>
-        </details>
-
-        <details class="group bg-white rounded-2xl border border-[#E1CFDD] p-6 open:shadow-md transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-umeed-purple list-none">
-            <span>How does UMEED Care pricing work? Are there setup fees?</span>
-            <span class="text-umeed-pink text-xl font-bold group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-sm text-gray-600 mt-3 leading-relaxed">
-            We operate on a transparent, performance-based percentage of net collections with $0 upfront setup fees on standard plans. We only get paid when your practice gets paid, keeping our incentives 100% aligned with your cash flow.
-          </p>
-        </details>
-
-        <details class="group bg-white rounded-2xl border border-[#E1CFDD] p-6 open:shadow-md transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-umeed-purple list-none">
-            <span>Do you handle behavioral health, telehealth, and supervisee billing?</span>
-            <span class="text-umeed-pink text-xl font-bold group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-sm text-gray-600 mt-3 leading-relaxed">
-            Yes. Behavioral health and outpatient therapy billing are core specialties of UMEED Care. We manage therapy CPT codes, telehealth place-of-service rules, mental health parity appeals, and incident-to / supervisory billing workflows.
-          </p>
-        </details>
-
-        <details class="group bg-white rounded-2xl border border-[#E1CFDD] p-6 open:shadow-md transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-umeed-purple list-none">
-            <span>How is patient data protected under HIPAA?</span>
-            <span class="text-umeed-pink text-xl font-bold group-open:rotate-45 transition">+</span>
-          </summary>
-          <p class="text-sm text-gray-600 mt-3 leading-relaxed">
-            Before reviewing any practice records or Protected Health Information (PHI), we execute a formal HIPAA Business Associate Agreement (BAA). All system access uses encrypted, role-based, audit-logged connections.
-          </p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Final CTA Banner -->
-  <section class="py-16 bg-umeed-purple text-white text-center px-4">
-    <div class="max-w-3xl mx-auto space-y-5">
-      <span class="font-accent text-2xl text-[#F15B71] block">Ready to Recover Lost Revenue?</span>
-      <h2 class="font-title text-3xl sm:text-5xl">GET YOUR FREE 10-POINT PRACTICE AUDIT</h2>
-      <p class="text-[#E1CFDD] text-sm sm:text-base">
-        Discover where claims are stalling or leaking revenue—with a written diagnostic report and custom rate quote. No contract required.
-      </p>
-      <div class="pt-2">
-        <button onclick="openAuditModal()" class="bg-umeed-pink hover:bg-umeed-pink-dark text-white font-semibold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-0.5">
-          Request Free Practice Audit &rarr;
-        </button>
+        </form>
       </div>
     </div>
   </section>
@@ -571,207 +519,43 @@
           <img src="UC Logo.png" alt="UMEED Care" class="h-12 w-auto bg-white rounded-xl p-1" />
           <div>
             <span class="font-title text-2xl text-white block leading-none">UMEED CARE</span>
-            <span class="font-accent text-sm text-[#F15B71]">Billing Solutions</span>
+            <span class="font-accent text-sm text-[#E1CFDD]">Billing Solutions</span>
           </div>
         </div>
         <p class="text-xs text-[#E1CFDD] max-w-md leading-relaxed">
-          A division of UMEED Center for Healing Relationships, LLC. Delivering HIPAA-compliant medical billing, behavioral health RCM, credentialing, and A/R recovery for healthcare practices nationwide.
+          Clinician-led medical and behavioral health billing solutions based in Timonium, Maryland—built on 20+ years of clinical experience and expanding internationally as Umid Care in Pakistan.
         </p>
       </div>
 
       <div>
-        <h4 class="font-title text-lg text-white mb-3">QUICK LINKS</h4>
+        <h4 class="font-title text-lg text-white mb-3">SERVICES</h4>
         <ul class="space-y-2 text-xs text-[#E1CFDD]">
-          <li><a href="#services" class="hover:text-white">Billing &amp; RCM Services</a></li>
-          <li><a href="#behavioral-health" class="hover:text-white">Behavioral Health Billing</a></li>
-          <li><a href="#ehr" class="hover:text-white">EHR Integrations</a></li>
-          <li><a href="#roi-calculator" class="hover:text-white">ROI Savings Calculator</a></li>
+          <li><a href="#service-office" class="hover:text-white">Office Management</a></li>
+          <li><a href="#service-billing" class="hover:text-white">Billing Management</a></li>
+          <li><a href="#service-coding" class="hover:text-white">Medical Coding</a></li>
+          <li><a href="#service-reporting" class="hover:text-white">Reporting</a></li>
         </ul>
       </div>
 
       <div>
-        <h4 class="font-title text-lg text-white mb-3">CONTACT US</h4>
+        <h4 class="font-title text-lg text-white mb-3">CONTACT</h4>
         <ul class="space-y-2 text-xs text-[#E1CFDD]">
-          <li>Timonium, Maryland (Serving All 50 States)</li>
+          <li>Timonium, Maryland</li>
+          <li>Email: <a href="mailto:info@umid-care.com" class="text-white hover:text-[#F15B71]">info@umid-care.com</a></li>
           <li>Phone: <a href="tel:4432027736" class="text-white hover:text-[#F15B71]">443-202-7736</a></li>
-          <li>Email: <a href="mailto:Info@umeedhealing.com" class="text-white hover:text-[#F15B71]">Info@umeedhealing.com</a></li>
-          <li>Web: <a href="https://umeedhealing.com" target="_blank" class="text-white hover:text-[#F15B71]">umeedhealing.com</a></li>
         </ul>
       </div>
     </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 flex flex-wrap justify-between items-center text-xs text-[#E1CFDD]/70 gap-2">
-      <span>&copy; 2026 UMEED Care Billing Solutions. All rights reserved.</span>
-      <span>HIPAA Compliant &bull; BAA Protected Workflows</span>
+      <span>&copy; 2026 UMEED Care and Billing Solutions. All rights reserved.</span>
+      <span>HIPAA Compliant Revenue Cycle Management</span>
     </div>
   </footer>
 
-  <!-- 2-Step Free Practice Audit Modal -->
-  <div id="auditModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-    <div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 shadow-2xl border border-[#E1CFDD] relative">
-      <button onclick="closeAuditModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-umeed-lavender-light text-umeed-purple font-bold hover:bg-[#E1CFDD] transition">&times;</button>
-
-      <!-- Progress Indicator -->
-      <div class="flex items-center gap-2 mb-4">
-        <span id="stepBadge" class="bg-umeed-pink text-white text-xs font-semibold px-3 py-1 rounded-full">Step 1 of 2</span>
-        <span class="font-accent text-sm text-umeed-purple">Free 10-Point Practice Audit</span>
-      </div>
-
-      <!-- Step 1 -->
-      <div id="auditStep1" class="space-y-4">
-        <h3 class="font-title text-2xl text-umeed-purple">TELL US ABOUT YOUR PRACTICE</h3>
-        <p class="text-xs text-gray-500">Please do not enter any patient identifiers (PHI) on this form.</p>
-
-        <div>
-          <label class="block text-xs font-semibold text-gray-700 mb-1">Practice Specialty *</label>
-          <select id="practiceSpecialty" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]">
-            <option value="Behavioral / Mental Health">Behavioral / Mental Health</option>
-            <option value="Primary Care / Family Medicine">Primary Care / Family Medicine</option>
-            <option value="Psychiatry">Psychiatry</option>
-            <option value="Multi-Specialty Clinic">Multi-Specialty Clinic</option>
-            <option value="Other Medical Specialty">Other Medical Specialty</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-gray-700 mb-1">Estimated Monthly Collections *</label>
-          <select id="monthlyVolume" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]">
-            <option value="Under $50k">Under $50k / month</option>
-            <option value="$50k - $150k" selected>$50k – $150k / month</option>
-            <option value="$150k - $300k">$150k – $300k / month</option>
-            <option value="$300k+">$300k+ / month</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-gray-700 mb-1">Biggest Billing Bottleneck *</label>
-          <select id="billingPainPoint" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]">
-            <option value="High claim denials & rejections">Too many claim denials &amp; rejections</option>
-            <option value="Aging A/R past 90+ days">Aging A/R piling up past 90+ days</option>
-            <option value="Credentialing & payer enrollment delays">Credentialing &amp; payer enrollment delays</option>
-            <option value="In-house billing staff overhead">In-house billing staff turnover / overhead</option>
-          </select>
-        </div>
-
-        <button onclick="goToStep2()" class="w-full bg-umeed-purple hover:bg-umeed-purple-dark text-white font-semibold py-3.5 rounded-full shadow-md transition mt-2">
-          Next: Where Should We Send Your Audit? &rarr;
-        </button>
-      </div>
-
-      <!-- Step 2 -->
-      <form id="auditStep2" onsubmit="submitAuditForm(event)" class="hidden space-y-4">
-        <h3 class="font-title text-2xl text-umeed-purple">WHERE SHOULD WE SEND YOUR REPORT?</h3>
-        <p class="text-xs text-gray-500">A mutual HIPAA BAA is executed prior to any claims review.</p>
-
-        <div>
-          <label class="block text-xs font-semibold text-gray-700 mb-1">Full Name *</label>
-          <input type="text" required placeholder="Dr. Jane Smith" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-gray-700 mb-1">Practice / Clinic Name *</label>
-          <input type="text" required placeholder="Healing Pathways Clinic" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
-        </div>
-
-        <div class="grid sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold text-gray-700 mb-1">Work Email *</label>
-            <input type="email" required placeholder="doctor@clinic.com" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-gray-700 mb-1">Direct Phone *</label>
-            <input type="tel" required placeholder="(443) 555-0199" class="w-full rounded-xl border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]" />
-          </div>
-        </div>
-
-        <div class="flex gap-3 pt-2">
-          <button type="button" onclick="goToStep1()" class="w-1/3 border border-[#E1CFDD] text-gray-700 font-semibold py-3 rounded-full hover:bg-umeed-lavender-light transition">
-            &larr; Back
-          </button>
-          <button type="submit" class="w-2/3 bg-umeed-pink hover:bg-umeed-pink-dark text-white font-semibold py-3 rounded-full shadow-md transition">
-            Request My Free Audit
-          </button>
-        </div>
-      </form>
-
-      <!-- Confirmation State -->
-      <div id="auditSuccess" class="hidden text-center py-6 space-y-3">
-        <div class="w-14 h-14 rounded-full bg-umeed-lavender text-umeed-purple font-title text-2xl flex items-center justify-center mx-auto">&#10003;</div>
-        <h3 class="font-title text-2xl text-umeed-purple">AUDIT REQUEST RECEIVED!</h3>
-        <p class="text-sm text-gray-600">
-          Thank you! A UMEED Care senior billing specialist will reach out within 1 business day with your HIPAA BAA and 10-point audit checklist.
-        </p>
-        <button onclick="closeAuditModal()" class="mt-4 bg-umeed-purple text-white text-sm font-semibold px-6 py-2.5 rounded-full">
-          Done
-        </button>
-      </div>
-    </div>
-  </div>
-
   <script>
-    // ROI Calculator Logic
-    const slider = document.getElementById('collectionsSlider');
-    const monthlyDisplay = document.getElementById('monthlyCollectionsDisplay');
-    const inHouseDisplay = document.getElementById('inHouseCostDisplay');
-    const umeedDisplay = document.getElementById('umeedCostDisplay');
-    const savingsDisplay = document.getElementById('annualSavingsDisplay');
-
-    function updateCalculator() {
-      const monthly = parseInt(slider.value, 10);
-      const annualCollections = monthly * 12;
-
-      // Estimated in-house billing cost scales with volume (base staff + overhead)
-      const inHouseAnnual = Math.round(58000 + annualCollections * 0.0277);
-      // UMEED Care performance rate (~4% average)
-      const umeedAnnual = Math.round(annualCollections * 0.04);
-      const savings = Math.max(inHouseAnnual - umeedAnnual, 18000);
-
-      monthlyDisplay.textContent = '$' + monthly.toLocaleString() + ' / mo';
-      inHouseDisplay.textContent = '$' + inHouseAnnual.toLocaleString() + ' / yr';
-      umeedDisplay.textContent = '$' + umeedAnnual.toLocaleString() + ' / yr';
-      savingsDisplay.textContent = '$' + savings.toLocaleString() + ' / yr';
-    }
-
-    slider.addEventListener('input', updateCalculator);
-    updateCalculator();
-
-    // 2-Step Modal Logic
-    const modal = document.getElementById('auditModal');
-    const step1 = document.getElementById('auditStep1');
-    const step2 = document.getElementById('auditStep2');
-    const successView = document.getElementById('auditSuccess');
-    const stepBadge = document.getElementById('stepBadge');
-
-    function openAuditModal() {
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      goToStep1();
-    }
-
-    function closeAuditModal() {
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function goToStep1() {
-      step1.classList.remove('hidden');
-      step2.classList.add('hidden');
-      successView.classList.add('hidden');
-      stepBadge.textContent = 'Step 1 of 2';
-    }
-
-    function goToStep2() {
-      step1.classList.add('hidden');
-      step2.classList.remove('hidden');
-      successView.classList.add('hidden');
-      stepBadge.textContent = 'Step 2 of 2';
-    }
-
-    function submitAuditForm(e) {
+    function handleContactSubmit(e) {
       e.preventDefault();
-      step1.classList.add('hidden');
-      step2.classList.add('hidden');
-      successView.classList.remove('hidden');
-      stepBadge.textContent = 'Completed';
+      document.getElementById('contactNotice').classList.remove('hidden');
     }
   </script>
 </body>
