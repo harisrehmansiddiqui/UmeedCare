@@ -62,7 +62,6 @@
     .bg-umeed-lavender-light { background-color: var(--umeed-lavender-light); }
     .border-umeed-lavender { border-color: var(--umeed-lavender); }
 
-    /* Clean hyphenation so justified paragraphs never stretch word gaps awkwardly */
     .justify-clean {
       text-align: justify;
       hyphens: auto;
@@ -103,7 +102,7 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700">
-        <a href="#about" class="hover:text-[#7D1F6C] transition">About Us</a>
+        <a href="#mission" class="hover:text-[#7D1F6C] transition">Our Mission</a>
 
         <!-- Services Dropdown -->
         <div class="relative group py-6">
@@ -111,16 +110,18 @@
             Services
             <svg class="w-4 h-4 text-umeed-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </a>
-          <div class="absolute left-0 top-full w-60 bg-white rounded-2xl shadow-xl border border-[#E1CFDD] py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
-            <a href="#service-office" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Office Management</a>
-            <a href="#service-billing" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Billing Management</a>
-            <a href="#service-coding" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Medical Coding</a>
-            <a href="#service-reporting" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Reporting &amp; Analytics</a>
+          <div class="absolute left-0 top-full w-64 bg-white rounded-2xl shadow-xl border border-[#E1CFDD] py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+            <a href="#service-front-office" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Front Office Management</a>
+            <a href="#service-billing" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Medical Billing</a>
+            <a href="#service-coding" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Medical Coding</a>
+            <a href="#service-credentialing" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Credentialing / Enrollment</a>
+            <a href="#service-audit" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Practice Audit</a>
+            <a href="#service-reports" class="block px-4 py-2 text-sm text-gray-700 hover:bg-umeed-lavender-light hover:text-[#7D1F6C]">Reports</a>
           </div>
         </div>
 
+        <a href="#why-choose-us" class="hover:text-[#7D1F6C] transition">Why Choose Us</a>
         <a href="#platform-transition" class="hover:text-[#7D1F6C] transition">Platform Transition</a>
-        <a href="#rates" class="hover:text-[#7D1F6C] transition">Competitive Rates</a>
         <a href="#team" class="hover:text-[#7D1F6C] transition">Team</a>
         <a href="#contact" class="hover:text-[#7D1F6C] transition">Contact Us</a>
       </nav>
@@ -144,11 +145,11 @@
           </div>
 
           <h1 class="font-title text-4xl sm:text-5xl lg:text-6xl text-umeed-purple leading-tight">
-            BILLING SOLUTIONS BUILT BY CLINICIANS WHO UNDERSTAND YOUR PRACTICE.
+            ENHANCING THE FINANCIAL HEALTH OF HEALTHCARE PROVIDERS.
           </h1>
 
           <p class="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl justify-clean">
-            Unlike generic billing vendors, <strong>UMEED Care and Billing Solutions</strong> was born out of over 20 years of real-world clinical practice ownership in Timonium, Maryland. We streamline credentialing, denial management, coding, and daily revenue operations with competitive rates.
+            At <strong>UMEED Care</strong>, we deliver a comprehensive suite of medical billing services designed to maximize revenue, reduce costs, and improve operational efficiency while maintaining the highest standards of compliance—backed by over 20 years of clinical experience in Timonium, Maryland.
           </p>
 
           <div class="flex flex-wrap items-center gap-4 pt-2">
@@ -167,7 +168,7 @@
             <div class="flex items-center gap-3 pb-4 border-b border-[#E1CFDD]">
               <img src="UC Logo.png" alt="UMEED Care" class="h-12 w-auto" />
               <div>
-                <h2 class="font-title text-xl text-umeed-purple">WHY UMEED CARE</h2>
+                <h2 class="font-title text-xl text-umeed-purple">UMEED CARE ADVANTAGE</h2>
                 <p class="font-accent text-sm text-umeed-purple">Clinical roots &bull; Local accountability</p>
               </div>
             </div>
@@ -175,19 +176,19 @@
             <ul class="space-y-3.5 text-sm text-gray-700">
               <li class="flex items-start gap-3">
                 <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
-                <span><strong>20+ Years Clinical Leadership:</strong> Built by active practice owners who understand payer rules inside out.</span>
+                <span><strong>20+ Years Clinical Leadership:</strong> Built by active practice owners in Timonium, Maryland.</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
-                <span><strong>End-to-End Credentialing &amp; Denials:</strong> Dedicated specialists resolving payer enrollment and denied claims fast.</span>
+                <span><strong>Complete 6-Pillar RCM Suite:</strong> Front Office, Medical Billing, Coding, Credentialing, Practice Audit &amp; Reports.</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
-                <span><strong>Independent Practice Transition:</strong> Step-by-step guidance for clinicians leaving Headway, BetterHelp &amp; InGrowth.</span>
+                <span><strong>Platform Transition Support:</strong> Guidance for clinicians moving away from Headway, BetterHelp &amp; InGrowth.</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="w-6 h-6 rounded-full bg-umeed-lavender text-umeed-purple font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
-                <span><strong>Competitive Rates:</strong> Transparent, flexible partnerships tailored to your practice size.</span>
+                <span><strong>Competitive Price &amp; Max Reimbursements:</strong> Transparent comparisons and deep payer expertise.</span>
               </li>
             </ul>
           </div>
@@ -196,83 +197,172 @@
     </div>
   </section>
 
-  <!-- Core Services -->
-  <section id="services" class="py-20 bg-white">
+  <!-- Our Mission & Core Pillars (Exact Content from Document) -->
+  <section id="mission" class="py-20 bg-white border-b border-[#E1CFDD]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14">
-        <span class="font-accent text-xl text-umeed-pink block mb-1">Comprehensive Practice Support</span>
-        <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">CORE BILLING &amp; PRACTICE SERVICES</h2>
-        <p class="text-gray-600 text-sm sm:text-base mt-3">
-          Four integrated pillars designed to remove administrative friction and protect your practice's revenue cycle.
+      <div class="max-w-4xl mx-auto text-center space-y-4 mb-14">
+        <span class="font-accent text-xl text-umeed-pink block">Who We Are &amp; What Drives Us</span>
+        <h2 class="font-title text-3xl sm:text-5xl text-umeed-purple">OUR MISSION</h2>
+        <p class="text-base sm:text-lg text-gray-700 leading-relaxed justify-clean">
+          At Umeed Care, our mission is to enhance the financial health of healthcare providers by delivering a comprehensive suite of medical billing services. We strive to maximize revenue, reduce costs, and improve operational efficiency while maintaining the highest standards of compliance.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-        <div id="service-office" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
-          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">01</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">OFFICE MANAGEMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
-            Front-end administrative workflows, patient eligibility verification, benefit checks, and prior authorization coordination before every appointment.
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-7">
+          <div class="w-11 h-11 rounded-xl bg-umeed-purple text-white font-title text-xl flex items-center justify-center mb-4">01</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">FINANCIAL HEALTH FOCUS</h3>
+          <p class="text-sm text-gray-700 leading-relaxed justify-clean">
+            Umeed Care is committed to improving the financial health of healthcare providers.
           </p>
         </div>
 
-        <div id="service-billing" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
-          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">02</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">BILLING MANAGEMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
-            Clean electronic claim submission, ERA/EOB payment posting, patient statement management, and proactive accounts receivable follow-up.
+        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-7">
+          <div class="w-11 h-11 rounded-xl bg-umeed-pink text-white font-title text-xl flex items-center justify-center mb-4">02</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">REVENUE OPTIMIZATION</h3>
+          <p class="text-sm text-gray-700 leading-relaxed justify-clean">
+            We strive to maximize revenue, reducing costs through efficient medical billing practices.
           </p>
         </div>
 
-        <div id="service-coding" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
-          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">03</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">CODING</h3>
-          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
-            Accurate ICD-10 and CPT coding reviews, telehealth place-of-service compliance, and modifier validation to prevent undercoding and payer audits.
-          </p>
-        </div>
-
-        <div id="service-reporting" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
-          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">04</div>
-          <h3 class="font-title text-xl text-umeed-purple mb-2">REPORTING</h3>
-          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
-            Clear, transparent financial reporting covering net collections, aging A/R buckets, payer reimbursement trends, and claim turnaround times.
+        <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-7">
+          <div class="w-11 h-11 rounded-xl bg-umeed-purple text-white font-title text-xl flex items-center justify-center mb-4">03</div>
+          <h3 class="font-title text-xl text-umeed-purple mb-2">COMPLIANCE PRIORITY</h3>
+          <p class="text-sm text-gray-700 leading-relaxed justify-clean">
+            Maintaining the highest standards of compliance, we ensure operational efficiency and risk mitigation.
           </p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Highlight Spotlights: Credentialing & Denial Management -->
-      <div class="grid md:grid-cols-2 gap-8">
-        <div class="rounded-3xl border-2 border-[#7D1F6C] bg-white p-8 shadow-sm">
-          <span class="inline-block bg-umeed-lavender text-umeed-purple text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
-          <h3 class="font-title text-2xl text-umeed-purple mb-3">PROVIDER CREDENTIALING &amp; CAQH ENROLLMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4 justify-clean">
-            Getting paneled with commercial insurers, Medicare, and Medicaid shouldn't delay your practice launch. Our credentialing specialists manage your CAQH profile, payer applications, and re-attestations from start to approval.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; Individual &amp; group practice payer enrollment</li>
-            <li>&bull; CAQH setup, document uploads &amp; 120-day attestations</li>
-            <li>&bull; Ongoing tracking until active in-network status</li>
+  <!-- Our Services (All 6 Exact Categories & Bullets from Document) -->
+  <section id="services" class="py-20 bg-umeed-lavender-light/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="font-accent text-xl text-umeed-pink block mb-1">OUR SERVICES</span>
+        <h2 class="font-title text-3xl sm:text-5xl text-umeed-purple">EXPLORE OUR SERVICES THAT WE OFFER</h2>
+        <p class="text-gray-700 text-sm sm:text-base mt-3 justify-clean">
+          Dive into a comprehensive suite designed to optimize medical billing, elevate revenue cycles, and streamline operational efficiency. Explore the possibilities and unlock financial success for your healthcare practice.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- 1. Front Office Management -->
+        <div id="service-front-office" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">01</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">FRONT OFFICE MANAGEMENT</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Patient Centric Approach</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Confirmation of Insurance Coverage</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Processing of Payment</span></li>
           </ul>
         </div>
 
-        <div class="rounded-3xl border-2 border-[#F15B71] bg-white p-8 shadow-sm">
-          <span class="inline-block bg-[#F15B71]/15 text-umeed-pink text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
-          <h3 class="font-title text-2xl text-umeed-purple mb-3">DENIAL MANAGEMENT &amp; A/R RECOVERY</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4 justify-clean">
-            Denied claims shouldn't be written off as lost income. We audit every rejection code, correct modifier or coding discrepancies, submit formal payer appeals, and recover stalled reimbursements.
-          </p>
-          <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
-            <li>&bull; Root-cause analysis to prevent repeat denials</li>
-            <li>&bull; Timely corrected claims &amp; formal appeals</li>
-            <li>&bull; Focused cleanup on 60 / 90 / 120+ day unpaid claims</li>
+        <!-- 2. Medical Billing -->
+        <div id="service-billing" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">02</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">MEDICAL BILLING</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Demographics/Charge Entry</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Claim Adjudication</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Denial Management</span></li>
+          </ul>
+        </div>
+
+        <!-- 3. Medical Coding -->
+        <div id="service-coding" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">03</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">MEDICAL CODING</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Extracting Documentation</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Codes Assignment</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Transparent Reporting</span></li>
+          </ul>
+        </div>
+
+        <!-- 4. Credentialing / Enrollment -->
+        <div id="service-credentialing" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">04</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">CREDENTIALING / ENROLLMENT</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Collection of Documents</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Client Consultation</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Quality Assurance</span></li>
+          </ul>
+        </div>
+
+        <!-- 5. Practice Audit -->
+        <div id="service-audit" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">05</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">PRACTICE AUDIT</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Claims Adjudications / AR reports</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Compliance Checks</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-pink font-bold">&bull;</span><span>Coding Accuracy Review</span></li>
+          </ul>
+        </div>
+
+        <!-- 6. Reports -->
+        <div id="service-reports" class="bg-white rounded-2xl border border-[#E1CFDD] p-7 shadow-sm hover:border-[#7D1F6C] transition">
+          <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">06</div>
+          <h3 class="font-title text-2xl text-umeed-purple mb-3">REPORTS</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Insightful Analytics</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Transparent Performance</span></li>
+            <li class="flex items-start gap-2"><span class="text-umeed-purple font-bold">&bull;</span><span>Customized Reporting</span></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Platform Transition Consultation Section -->
+  <!-- Reason to Choose Us (Exact Content from Document) -->
+  <section id="why-choose-us" class="py-20 bg-umeed-purple text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="font-accent text-xl text-[#F15B71] block mb-1">BOOSTING HEALTHCARE SUCCESS</span>
+        <h2 class="font-title text-3xl sm:text-5xl text-white">REASON TO CHOOSE US</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 01 Competitive Price -->
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-8 space-y-3">
+          <div class="font-title text-4xl text-[#F15B71]">01</div>
+          <h3 class="font-title text-2xl text-white">COMPETITIVE PRICE</h3>
+          <p class="text-sm text-[#E1CFDD] leading-relaxed justify-clean">
+            Umeed Care Billing goes beyond standard offerings, surpassing basic billing services with a comprehensive suite that ensures an accurate "apples to apples" comparison when selecting your billing service.
+          </p>
+        </div>
+
+        <!-- 02 Uninterrupted Services -->
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-8 space-y-3">
+          <div class="font-title text-4xl text-[#F15B71]">02</div>
+          <h3 class="font-title text-2xl text-white">UNINTERRUPTED SERVICES</h3>
+          <p class="text-sm text-[#E1CFDD] leading-relaxed justify-clean">
+            Count on us for prompt responses to patient calls, efficient insurance claim submissions, and proactive resolution of any cash flow challenges. Our dedicated team is always prepared to keep your operations running smoothly.
+          </p>
+        </div>
+
+        <!-- 03 Max Reimbursements -->
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-8 space-y-3">
+          <div class="font-title text-4xl text-[#F15B71]">03</div>
+          <h3 class="font-title text-2xl text-white">MAX REIMBURSEMENTS</h3>
+          <p class="text-sm text-[#E1CFDD] leading-relaxed justify-clean">
+            Umeed Care Billing: Your Trusted Partner. Our team's expertise ensures maximum reimbursement through a deep understanding of reimbursement structures and payer contracts.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="#contact" class="inline-block bg-umeed-pink hover:bg-umeed-pink-dark text-white font-semibold px-8 py-4 rounded-full shadow-lg transition">
+          Request a Custom Proposal &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform Transition Consultation Section (Headway, BetterHelp, InGrowth Therapy) -->
   <section id="platform-transition" class="py-20 bg-umeed-lavender/45 border-y border-[#E1CFDD]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-lg p-8 sm:p-12 grid lg:grid-cols-12 gap-10 items-center">
@@ -309,22 +399,6 @@
             Talk to Our Transition Team &rarr;
           </a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Competitive Rates Section -->
-  <section id="rates" class="py-16 bg-umeed-purple text-white">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-      <span class="font-accent text-2xl text-[#F15B71] block">Aligned With Your Growth</span>
-      <h2 class="font-title text-3xl sm:text-5xl">COMPETITIVE RATES TAILORED TO YOUR PRACTICE</h2>
-      <p class="text-[#E1CFDD] text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-        Every healthcare practice has unique claim volumes, payer mixes, and administrative needs. Instead of rigid one-size-fits-all tiers, UMEED Care offers <strong>competitive rates</strong> structured transparently around your specialty and operational goals—so you keep more of what you earn.
-      </p>
-      <div class="pt-2">
-        <a href="#contact" class="inline-block bg-white text-umeed-purple hover:bg-[#f8f2f6] font-semibold px-8 py-3.5 rounded-full shadow-lg transition">
-          Request a Custom Proposal &rarr;
-        </a>
       </div>
     </div>
   </section>
@@ -494,9 +568,9 @@
           <div>
             <label class="block text-xs font-semibold text-gray-700 mb-1">Area of Interest *</label>
             <select class="w-full rounded-xl bg-white border border-[#E1CFDD] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#7D1F6C]">
-              <option>Full Billing &amp; Office Management</option>
-              <option>Provider Credentialing &amp; CAQH Enrollment</option>
-              <option>Denial Management &amp; A/R Recovery</option>
+              <option>Front Office &amp; Medical Billing Management</option>
+              <option>Medical Coding &amp; Practice Audit</option>
+              <option>Credentialing / Enrollment</option>
               <option>Transitioning Away from Headway / BetterHelp / InGrowth</option>
               <option>Competitive Rates Quote</option>
             </select>
@@ -537,10 +611,12 @@
       <div>
         <h4 class="font-title text-lg text-white mb-3">SERVICES</h4>
         <ul class="space-y-2 text-xs text-[#E1CFDD]">
-          <li><a href="#service-office" class="hover:text-white">Office Management</a></li>
-          <li><a href="#service-billing" class="hover:text-white">Billing Management</a></li>
+          <li><a href="#service-front-office" class="hover:text-white">Front Office Management</a></li>
+          <li><a href="#service-billing" class="hover:text-white">Medical Billing</a></li>
           <li><a href="#service-coding" class="hover:text-white">Medical Coding</a></li>
-          <li><a href="#service-reporting" class="hover:text-white">Reporting</a></li>
+          <li><a href="#service-credentialing" class="hover:text-white">Credentialing / Enrollment</a></li>
+          <li><a href="#service-audit" class="hover:text-white">Practice Audit</a></li>
+          <li><a href="#service-reports" class="hover:text-white">Reports</a></li>
         </ul>
       </div>
 
