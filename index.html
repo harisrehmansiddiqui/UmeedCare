@@ -61,6 +61,13 @@
     .bg-umeed-lavender { background-color: var(--umeed-lavender); }
     .bg-umeed-lavender-light { background-color: var(--umeed-lavender-light); }
     .border-umeed-lavender { border-color: var(--umeed-lavender); }
+
+    /* Clean hyphenation so justified paragraphs never stretch word gaps awkwardly */
+    .justify-clean {
+      text-align: justify;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-[#F15B71] selection:text-white">
@@ -79,7 +86,7 @@
       <div class="flex items-center gap-4 font-medium">
         <a href="tel:4432027736" class="hover:text-[#F15B71] transition">443-202-7736</a>
         <span class="text-white/40">|</span>
-        <a href="mailto:info@umeed-care.com" class="hover:text-[#F15B71] transition">info@umeed-care.com</a>
+        <a href="mailto:info@umid-care.com" class="hover:text-[#F15B71] transition">info@umid-care.com</a>
       </div>
     </div>
   </div>
@@ -126,7 +133,7 @@
     </div>
   </header>
 
-  <!-- Hero Section (Supports Static Image, GIF, or Video Banner) -->
+  <!-- Hero Section -->
   <section class="relative overflow-hidden bg-gradient-to-br from-[#f8f2f6] via-[#E1CFDD]/45 to-white pt-14 pb-20 lg:pt-20 lg:pb-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
@@ -140,7 +147,7 @@
             BILLING SOLUTIONS BUILT BY CLINICIANS WHO UNDERSTAND YOUR PRACTICE.
           </h1>
 
-          <p class="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl">
+          <p class="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl justify-clean">
             Unlike generic billing vendors, <strong>UMEED Care and Billing Solutions</strong> was born out of over 20 years of real-world clinical practice ownership in Timonium, Maryland. We streamline credentialing, denial management, coding, and daily revenue operations with competitive rates.
           </p>
 
@@ -154,7 +161,7 @@
           </div>
         </div>
 
-        <!-- Hero Right Visual Container (Ready for Static Banner, GIF, or Video) -->
+        <!-- Hero Right Visual Container -->
         <div class="lg:col-span-5">
           <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-xl p-7 sm:p-8 space-y-5">
             <div class="flex items-center gap-3 pb-4 border-b border-[#E1CFDD]">
@@ -189,7 +196,7 @@
     </div>
   </section>
 
-  <!-- Core Services (Matching Dropdown: Office Mgmt, Billing Mgmt, Coding, Reporting) -->
+  <!-- Core Services -->
   <section id="services" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -204,7 +211,7 @@
         <div id="service-office" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
           <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">01</div>
           <h3 class="font-title text-xl text-umeed-purple mb-2">OFFICE MANAGEMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
+          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
             Front-end administrative workflows, patient eligibility verification, benefit checks, and prior authorization coordination before every appointment.
           </p>
         </div>
@@ -212,7 +219,7 @@
         <div id="service-billing" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
           <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">02</div>
           <h3 class="font-title text-xl text-umeed-purple mb-2">BILLING MANAGEMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
+          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
             Clean electronic claim submission, ERA/EOB payment posting, patient statement management, and proactive accounts receivable follow-up.
           </p>
         </div>
@@ -220,7 +227,7 @@
         <div id="service-coding" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
           <div class="w-10 h-10 rounded-xl bg-umeed-purple text-white font-title text-lg flex items-center justify-center mb-4">03</div>
           <h3 class="font-title text-xl text-umeed-purple mb-2">CODING</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
+          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
             Accurate ICD-10 and CPT coding reviews, telehealth place-of-service compliance, and modifier validation to prevent undercoding and payer audits.
           </p>
         </div>
@@ -228,7 +235,7 @@
         <div id="service-reporting" class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
           <div class="w-10 h-10 rounded-xl bg-umeed-pink text-white font-title text-lg flex items-center justify-center mb-4">04</div>
           <h3 class="font-title text-xl text-umeed-purple mb-2">REPORTING</h3>
-          <p class="text-sm text-gray-600 leading-relaxed">
+          <p class="text-sm text-gray-600 leading-relaxed justify-clean">
             Clear, transparent financial reporting covering net collections, aging A/R buckets, payer reimbursement trends, and claim turnaround times.
           </p>
         </div>
@@ -239,7 +246,7 @@
         <div class="rounded-3xl border-2 border-[#7D1F6C] bg-white p-8 shadow-sm">
           <span class="inline-block bg-umeed-lavender text-umeed-purple text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
           <h3 class="font-title text-2xl text-umeed-purple mb-3">PROVIDER CREDENTIALING &amp; CAQH ENROLLMENT</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
+          <p class="text-sm text-gray-600 leading-relaxed mb-4 justify-clean">
             Getting paneled with commercial insurers, Medicare, and Medicaid shouldn't delay your practice launch. Our credentialing specialists manage your CAQH profile, payer applications, and re-attestations from start to approval.
           </p>
           <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
@@ -252,7 +259,7 @@
         <div class="rounded-3xl border-2 border-[#F15B71] bg-white p-8 shadow-sm">
           <span class="inline-block bg-[#F15B71]/15 text-umeed-pink text-xs font-semibold px-3 py-1 rounded-full mb-3">Dedicated Service Spotlight</span>
           <h3 class="font-title text-2xl text-umeed-purple mb-3">DENIAL MANAGEMENT &amp; A/R RECOVERY</h3>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">
+          <p class="text-sm text-gray-600 leading-relaxed mb-4 justify-clean">
             Denied claims shouldn't be written off as lost income. We audit every rejection code, correct modifier or coding discrepancies, submit formal payer appeals, and recover stalled reimbursements.
           </p>
           <ul class="text-xs text-gray-700 space-y-1.5 font-medium">
@@ -265,7 +272,7 @@
     </div>
   </section>
 
-  <!-- Platform Transition Consultation Section (Headway, BetterHelp, InGrowth Therapy) -->
+  <!-- Platform Transition Consultation Section -->
   <section id="platform-transition" class="py-20 bg-umeed-lavender/45 border-y border-[#E1CFDD]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="bg-white rounded-3xl border border-[#E1CFDD] shadow-lg p-8 sm:p-12 grid lg:grid-cols-12 gap-10 items-center">
@@ -274,7 +281,7 @@
           <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple leading-tight">
             TRANSITIONING AWAY FROM HEADWAY, BETTERHELP, OR INGROWTH THERAPY?
           </h2>
-          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed justify-clean">
             Third-party marketplaces are an easy starting point, but they often limit your reimbursement rates, brand ownership, and long-term growth. <strong>UMEED Care</strong> provides hands-on consultation and full billing infrastructure to help therapists and group practices transition smoothly into independent insurance billing.
           </p>
           <div class="grid sm:grid-cols-2 gap-3 pt-2 text-xs font-medium text-gray-700">
@@ -295,7 +302,7 @@
 
         <div class="lg:col-span-5 bg-umeed-purple text-white rounded-2xl p-7 space-y-4">
           <h3 class="font-title text-2xl">BOOK A TRANSITION CONSULTATION</h3>
-          <p class="text-xs text-[#E1CFDD] leading-relaxed">
+          <p class="text-xs text-[#E1CFDD] leading-relaxed justify-clean">
             Speak directly with our billing and credentialing consultants about moving your caseload off third-party platforms onto your own independent practice infrastructure.
           </p>
           <a href="#contact" class="inline-block w-full text-center bg-umeed-pink hover:bg-umeed-pink-dark text-white font-semibold py-3.5 rounded-full transition">
@@ -306,7 +313,7 @@
     </div>
   </section>
 
-  <!-- Competitive Rates Section (No Specific Percentages) -->
+  <!-- Competitive Rates Section -->
   <section id="rates" class="py-16 bg-umeed-purple text-white">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
       <span class="font-accent text-2xl text-[#F15B71] block">Aligned With Your Growth</span>
@@ -329,11 +336,11 @@
         <div class="lg:col-span-6 space-y-5">
           <span class="font-accent text-xl text-umeed-pink block">Our Story &amp; Footprint</span>
           <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">ROOTED IN 20+ YEARS OF CLINICAL CARE</h2>
-          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed justify-clean">
             Headquartered in <strong>Timonium, Maryland</strong>, UMEED Care and Billing Solutions was created as an extension of our established clinical practice to solve the exact reimbursement, credentialing, and administrative hurdles providers face every day.
           </p>
-          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
-            Beyond supporting healthcare providers across the United States, our organization is also expanding its clinical care mission internationally—operating as <strong>UMEED Care in Pakistan</strong> to deliver accessible, high-standard clinical support.
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed justify-clean">
+            Beyond supporting healthcare providers across the United States, our organization is also expanding its clinical care mission internationally—operating as <strong>Umid Care in Pakistan</strong> to deliver accessible, high-standard clinical support.
           </p>
         </div>
 
@@ -341,14 +348,14 @@
           <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
             <div class="font-title text-xl text-umeed-purple mb-2">US HEADQUARTERS</div>
             <p class="text-sm font-semibold text-gray-800">Timonium, Maryland</p>
-            <p class="text-xs text-gray-600 mt-2 leading-relaxed">
+            <p class="text-xs text-gray-600 mt-2 leading-relaxed justify-clean">
               Local US presence serving behavioral health clinics, solo practitioners, and outpatient medical practices nationwide.
             </p>
           </div>
           <div class="rounded-2xl border border-[#E1CFDD] bg-umeed-lavender-light/60 p-6">
             <div class="font-title text-xl text-umeed-purple mb-2">GLOBAL EXTENSION</div>
-            <p class="text-sm font-semibold text-gray-800">UMEED Care (Pakistan)</p>
-            <p class="text-xs text-gray-600 mt-2 leading-relaxed">
+            <p class="text-sm font-semibold text-gray-800">Umid Care (Pakistan)</p>
+            <p class="text-xs text-gray-600 mt-2 leading-relaxed justify-clean">
               Extending our clinical care commitment and dedicated operational excellence across international communities.
             </p>
           </div>
@@ -380,17 +387,17 @@
           </div>
           <div class="lg:col-span-9 space-y-3">
             <span class="inline-block bg-umeed-lavender text-umeed-purple text-xs font-semibold px-3 py-1 rounded-full">CEO Message &amp; Clinical Background</span>
-            <p class="text-sm text-gray-700 leading-relaxed">
+            <p class="text-sm text-gray-700 leading-relaxed justify-clean">
               Dr. Misbha E. Qureshi brings over <strong>20 years of clinical and practice-ownership experience</strong> to UMEED Care Billing Solutions. She earned her B.S. in Family Studies and B.A. in Criminology/Criminal Justice from the University of Maryland, College Park (2006), followed by her Master’s and Doctoral degrees in Couple and Family Therapy from Drexel University (2017).
             </p>
-            <p class="text-sm text-gray-700 leading-relaxed">
+            <p class="text-sm text-gray-700 leading-relaxed justify-clean">
               As Owner and CEO of UMEED Center for Healing Relationships, LLC in Timonium, Maryland, Dr. Qureshi has navigated credentialing, payer compliance, and reimbursement challenges firsthand—inspiring her to build a transparent, clinician-centered billing partner that lets providers focus fully on patient care.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Executive & Departmental Roster (8 Members) -->
+      <!-- Executive & Departmental Roster -->
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="bg-white rounded-2xl border border-[#E1CFDD] p-6 text-center">
           <div class="w-20 h-20 mx-auto rounded-full bg-umeed-lavender flex items-center justify-center text-umeed-purple font-title text-lg mb-3">JQ</div>
@@ -450,12 +457,12 @@
       <div class="lg:col-span-5 space-y-5">
         <span class="font-accent text-xl text-umeed-pink block">Get In Touch</span>
         <h2 class="font-title text-3xl sm:text-4xl text-umeed-purple">START A CONVERSATION WITH OUR TEAM</h2>
-        <p class="text-sm text-gray-600 leading-relaxed">
+        <p class="text-sm text-gray-600 leading-relaxed justify-clean">
           Whether you are launching a new private practice, transitioning off Headway or BetterHelp, or looking to streamline billing and credentialing, our Timonium team is ready to help.
         </p>
         <div class="space-y-3 text-sm text-gray-700 pt-2">
           <div><strong class="text-umeed-purple">Location:</strong> Timonium, Maryland</div>
-          <div><strong class="text-umeed-purple">Email:</strong> <a href="mailto:info@umeed-care.com" class="hover:text-[#F15B71]">info@umeed-care.com</a></div>
+          <div><strong class="text-umeed-purple">Email:</strong> <a href="mailto:info@umid-care.com" class="hover:text-[#F15B71]">info@umid-care.com</a></div>
           <div><strong class="text-umeed-purple">Phone:</strong> <a href="tel:4432027736" class="hover:text-[#F15B71]">443-202-7736</a></div>
         </div>
       </div>
@@ -504,7 +511,7 @@
             Send Inquiry to UMEED Care &rarr;
           </button>
           <p id="contactNotice" class="hidden text-xs text-center font-semibold text-umeed-purple pt-2">
-            Thank you! Your message has been routed to info@umeed-care.com. Our team will follow up shortly.
+            Thank you! Your message has been routed to info@umid-care.com. Our team will follow up shortly.
           </p>
         </form>
       </div>
@@ -522,8 +529,8 @@
             <span class="font-accent text-sm text-[#E1CFDD]">Billing Solutions</span>
           </div>
         </div>
-        <p class="text-xs text-[#E1CFDD] max-w-md leading-relaxed">
-          Clinician-led medical and behavioral health billing solutions based in Timonium, Maryland—built on 20+ years of clinical experience and expanding internationally as UMEED Care in Pakistan.
+        <p class="text-xs text-[#E1CFDD] max-w-md leading-relaxed justify-clean">
+          Clinician-led medical and behavioral health billing solutions based in Timonium, Maryland—built on 20+ years of clinical experience and expanding internationally as Umid Care in Pakistan.
         </p>
       </div>
 
@@ -541,7 +548,7 @@
         <h4 class="font-title text-lg text-white mb-3">CONTACT</h4>
         <ul class="space-y-2 text-xs text-[#E1CFDD]">
           <li>Timonium, Maryland</li>
-          <li>Email: <a href="mailto:info@umeed-care.com" class="text-white hover:text-[#F15B71]">info@Umeed-care.com</a></li>
+          <li>Email: <a href="mailto:info@umid-care.com" class="text-white hover:text-[#F15B71]">info@umid-care.com</a></li>
           <li>Phone: <a href="tel:4432027736" class="text-white hover:text-[#F15B71]">443-202-7736</a></li>
         </ul>
       </div>
