@@ -392,4 +392,964 @@
       grid-template-columns: 1fr 1fr;
       gap: 16px;
     }
-    .feature-
+    .feature-card {
+      background: var(--lavender-bg);
+      border: 1px solid var(--lavender);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .badge-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--purple);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .badge-num.pink {
+      background: var(--pink);
+    }
+
+    /* 6 Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px rgba(125, 31, 108, 0.08);
+    }
+    .service-card h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--purple);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .service-list {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+    .service-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 9px;
+    }
+    .service-list li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--pink);
+      flex-shrink: 0;
+    }
+    .explore-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: var(--lavender-bg);
+      border: 1px solid var(--lavender);
+      color: var(--purple);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .explore-btn:hover {
+      background: var(--purple);
+      color: var(--white);
+      border-color: var(--purple);
+    }
+
+    /* Pricing Banner */
+    .pricing-box {
+      background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+      color: var(--white);
+      border-radius: 28px;
+      padding: 48px;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 32px;
+    }
+    .price-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 20px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured {
+      background: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--pink);
+    }
+    .price-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .price-card.featured h3 {
+      color: var(--purple);
+    }
+    .price-sub {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 14px;
+    }
+    .price-card p {
+      font-size: 13.5px;
+      margin-bottom: 22px;
+      color: var(--lavender);
+    }
+    .price-card.featured p {
+      color: var(--muted);
+    }
+    .btn-white {
+      display: block;
+      text-align: center;
+      background: var(--white);
+      color: var(--purple);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 12px;
+      border-radius: 12px;
+    }
+    .btn-white:hover {
+      background: var(--lavender);
+    }
+
+    /* Team Section */
+    .ceo-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 24px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .ceo-avatar {
+      width: 190px;
+      height: 190px;
+      margin: 0 auto;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--purple), var(--pink));
+      padding: 4px;
+    }
+    .ceo-avatar-inner {
+      width: 100%;
+      height: 100%;
+      background: var(--lavender-bg);
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12px;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .team-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 20px;
+      padding: 24px 18px;
+      text-align: center;
+    }
+    .team-initials {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 14px auto;
+      border-radius: 18px;
+      background: var(--lavender-bg);
+      border: 1px solid var(--lavender);
+      color: var(--purple);
+      font-size: 20px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .team-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--purple);
+    }
+    .team-role {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--pink);
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* FAQ */
+    .faq-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    details.faq-item {
+      background: var(--lavender-bg);
+      border: 1px solid var(--lavender);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+    }
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--purple);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.faq-item p {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .info-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 20px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+    .info-block {
+      margin-bottom: 16px;
+    }
+    .info-block:last-child {
+      margin-bottom: 0;
+    }
+    .info-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--pink);
+      letter-spacing: 0.06em;
+    }
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 24px;
+      padding: 34px;
+      box-shadow: 0 16px 36px rgba(45, 42, 50, 0.06);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--purple);
+      margin-bottom: 6px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--lavender);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--white);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--purple);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--purple);
+      color: var(--white);
+      padding: 56px 0 28px 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1.1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .footer h4 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--pink);
+      margin-bottom: 14px;
+    }
+    .footer ul {
+      list-style: none;
+    }
+    .footer li {
+      margin-bottom: 8px;
+      font-size: 13.5px;
+      color: var(--lavender);
+    }
+    .footer li a:hover {
+      color: var(--white);
+    }
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--lavender);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid, .two-col, .contact-grid, .ceo-card {
+        grid-template-columns: 1fr;
+      }
+      .services-grid, .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nav {
+        display: none;
+      }
+    }
+    @media (max-width: 600px) {
+      .services-grid, .pricing-grid, .feature-cards, .form-row, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 30px;
+      }
+      .pricing-box {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>HIPAA-Compliant Behavioral Health &amp; Outpatient Revenue Cycle Partner</span>
+      <div>
+        <a href="mailto:info@umeed-care.com">&#9993; info@umeed-care.com</a>
+        <span style="margin: 0 10px; opacity: 0.6;">|</span>
+        <span>Timonium, Maryland &bull; Nationwide US Support</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">UC</div>
+        <div>
+          <span class="brand-name display-title">UMEED CARE</span>
+          <span class="brand-sub">&amp; Billing Solutions</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#top" class="nav-active">Home</a>
+        <a href="#about">About Us</a>
+        <div class="dropdown">
+          <a href="#services">Services &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="front-office.html">Front Office Management</a>
+            <a href="medical-billing.html">Medical Billing</a>
+            <a href="medical-coding.html">Medical Coding</a>
+            <a href="credentialing.html">Credentialing / Enrollment</a>
+            <a href="practice-audit.html">Practice Audit</a>
+            <a href="reports.html">Reports &amp; Analytics</a>
+          </div>
+        </div>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Our Team</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn-primary">Free Practice Audit</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow-pill">
+          <span class="dot-pink"></span>
+          <span>Founded on 20+ Years of Clinical Leadership</span>
+        </div>
+
+        <h1 class="display-title">
+          Behavioral Health Medical Billing &amp; Revenue Cycle Management Built for Practice Growth
+        </h1>
+
+        <p class="hero-script">
+          "Umeed" means hope — empowering clinicians to focus on healing while we protect your revenue.
+        </p>
+
+        <p class="lead justified">
+          UMEED Care &amp; Billing Solutions partners with behavioral health practices, outpatient clinics, therapists, and independent providers across the United States to reduce claim denials, accelerate insurance reimbursements, and simplify credentialing. Whether you are scaling an established outpatient group or transitioning away from high-fee third-party marketplaces like Headway, BetterHelp, or InGrowth into full practice independence, our dedicated billing team delivers precision revenue cycle management at highly competitive rates.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Request a Free Practice Audit</a>
+          <a href="#services" class="btn-outline">Explore Our 6 Pillars</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-head">
+          <div>
+            <span style="font-size: 11px; font-weight: 700; color: var(--pink); text-transform: uppercase;">Practice Performance Benchmark</span>
+            <h2 style="font-size: 18px; font-weight: 800; color: var(--purple);">End-to-End RCM Precision</h2>
+          </div>
+          <span style="background: var(--lavender-bg); color: var(--purple); font-size: 11px; font-weight: 700; padding: 5px 12px; border-radius: 999px;">HIPAA Ready</span>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric-box">
+            <div class="metric-val">24–48 Hrs</div>
+            <div class="metric-lbl">Electronic Claim Scrubbing &amp; Submission</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val pink">6 Pillars</div>
+            <div class="metric-lbl">Front Office to Financial Reporting</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">20+ Yrs</div>
+            <div class="metric-lbl">Behavioral Health Clinical Experience</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val pink">Transparent</div>
+            <div class="metric-lbl">Competitive Rates &amp; Zero Hidden Fees</div>
+          </div>
+        </div>
+
+        <div class="hero-banner-note">
+          <span>Leaving Headway, BetterHelp, or InGrowth? We handle your direct payer credentialing &amp; billing setup.</span>
+          <a href="credentialing.html" class="btn-pink" style="padding: 9px 16px; font-size: 12px; white-space: nowrap;">Learn How</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <span class="section-tag">About UMEED Care</span>
+        <h2 class="section-title display-title">Clinical Understanding Meets Revenue Cycle Discipline</h2>
+        <p class="justified" style="font-size: 15px; margin-bottom: 16px;">
+          Headquartered in Timonium, Maryland with global operational support, UMEED Care &amp; Billing Solutions was built from the inside out by clinicians and healthcare administrators who understand the realities of outpatient and behavioral health care. Unlike generic billing clearinghouses that treat psychotherapy, family therapy, and psychiatric visits like routine medical codes, our team masters behavioral health CPT codes, telehealth modifiers, medical necessity documentation, and payer-specific parity rules.
+        </p>
+        <p class="justified" style="font-size: 15px;">
+          From verifying patient benefits before the first intake session to resolving aged accounts receivable and delivering clear monthly financial analytics, we act as a seamless extension of your practice. Explore our <a href="medical-billing.html" style="color: var(--purple); font-weight: 700; text-decoration: underline;">full-cycle medical billing</a> and <a href="practice-audit.html" style="color: var(--purple); font-weight: 700; text-decoration: underline;">practice compliance audits</a> to see how we protect the revenue your clinicians earn.
+        </p>
+      </div>
+
+      <div class="feature-cards">
+        <div class="feature-card">
+          <div class="badge-num">01</div>
+          <h3 style="font-size: 16px; font-weight: 700; color: var(--purple); margin-bottom: 6px;">Behavioral Health Mastery</h3>
+          <p class="justified" style="font-size: 13px; color: var(--muted);">
+            Specialized handling of individual, couples, family, group, and telehealth billing rules across commercial insurers, Medicare, and Medicaid.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="badge-num pink">02</div>
+          <h3 style="font-size: 16px; font-weight: 700; color: var(--purple); margin-bottom: 6px;">Independent Practice Freedom</h3>
+          <p class="justified" style="font-size: 13px; color: var(--muted);">
+            We help solo and group practitioners transition off third-party platforms into direct insurance panels so you retain ownership of your caseload.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="badge-num pink">03</div>
+          <h3 style="font-size: 16px; font-weight: 700; color: var(--purple); margin-bottom: 6px;">Proactive Denial Prevention</h3>
+          <p class="justified" style="font-size: 13px; color: var(--muted);">
+            Every claim undergoes multi-point scrubbing for modifier accuracy, authorization validity, and diagnosis alignment prior to submission.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="badge-num">04</div>
+          <h3 style="font-size: 16px; font-weight: 700; color: var(--purple); margin-bottom: 6px;">HIPAA-Secure Workflows</h3>
+          <p class="justified" style="font-size: 13px; color: var(--muted);">
+            Strict administrative, technical, and physical safeguards protect patient privacy across every EHR platform and clearinghouse connection.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Core Service Pillars -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our 6 Core RCM Pillars</span>
+        <h2 class="section-title display-title">Comprehensive Practice Management &amp; Medical Billing Services</h2>
+        <p class="section-sub">Choose full end-to-end revenue cycle management or modular support tailored to your clinic's exact operational needs.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 01 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num">01</div>
+            <h3 class="display-title">Front Office Management</h3>
+            <ul class="service-list">
+              <li>Patient Centric Approach</li>
+              <li>Confirmation of Insurance Coverage</li>
+              <li>Processing of Payment</li>
+            </ul>
+          </div>
+          <a href="front-office.html" class="explore-btn">Explore Front Office Management &rarr;</a>
+        </article>
+
+        <!-- 02 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num pink">02</div>
+            <h3 class="display-title">Medical Billing</h3>
+            <ul class="service-list">
+              <li>Demographics / Charge Entry</li>
+              <li>Claim Adjudication</li>
+              <li>Denial Management</li>
+            </ul>
+          </div>
+          <a href="medical-billing.html" class="explore-btn">Explore Medical Billing &rarr;</a>
+        </article>
+
+        <!-- 03 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num">03</div>
+            <h3 class="display-title">Medical Coding</h3>
+            <ul class="service-list">
+              <li>Extracting Documentation</li>
+              <li>Codes Assignment</li>
+              <li>Transparent Reporting</li>
+            </ul>
+          </div>
+          <a href="medical-coding.html" class="explore-btn">Explore Medical Coding &rarr;</a>
+        </article>
+
+        <!-- 04 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num pink">04</div>
+            <h3 class="display-title">Credentialing / Enrollment</h3>
+            <ul class="service-list">
+              <li>Collection of Documents</li>
+              <li>Client Consultation</li>
+              <li>Quality Assurance</li>
+            </ul>
+          </div>
+          <a href="credentialing.html" class="explore-btn">Explore Credentialing Services &rarr;</a>
+        </article>
+
+        <!-- 05 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num">05</div>
+            <h3 class="display-title">Practice Audit</h3>
+            <ul class="service-list">
+              <li>Claims Adjudications / AR Reports</li>
+              <li>Compliance Checks</li>
+              <li>Coding Accuracy Review</li>
+            </ul>
+          </div>
+          <a href="practice-audit.html" class="explore-btn">Explore Practice Audit &rarr;</a>
+        </article>
+
+        <!-- 06 -->
+        <article class="service-card">
+          <div>
+            <div class="badge-num pink">06</div>
+            <h3 class="display-title">Reports</h3>
+            <ul class="service-list">
+              <li>Insightful Analytics</li>
+              <li>Transparent Performance</li>
+              <li>Customized Reporting</li>
+            </ul>
+          </div>
+          <a href="reports.html" class="explore-btn">Explore Reports &amp; Analytics &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Competitive Pricing Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="pricing-box">
+        <span style="display: inline-block; background: var(--pink); color: var(--white); font-size: 11px; font-weight: 700; padding: 5px 14px; border-radius: 999px; text-transform: uppercase; margin-bottom: 14px;">
+          Competitive Rates &bull; Flexible Models
+        </span>
+        <h2 class="display-title" style="font-size: 32px; line-height: 1.25; margin-bottom: 12px;">
+          Transparent, Competitive Pricing Designed Around Your Practice Volume
+        </h2>
+        <p class="justified" style="max-width: 760px; color: var(--lavender); font-size: 15px;">
+          We believe high-precision billing and credentialing should expand your margins without adding unnecessary administrative overhead. UMEED Care offers competitive rates with no hidden clearinghouse markups or surprise onboarding fees.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <h3>Full-Cycle RCM</h3>
+              <div class="price-sub">Performance-Aligned Percentage</div>
+              <p class="justified">
+                Complete end-to-end billing, coding review, claim scrubbing, payment posting, AR recovery, and monthly executive reporting—our model scales directly with your collections.
+              </p>
+            </div>
+            <a href="#contact" class="btn-white">Request Custom Rate Quote</a>
+          </div>
+
+          <div class="price-card featured">
+            <div>
+              <span style="display: inline-block; background: var(--lavender-bg); color: var(--pink); font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 6px; text-transform: uppercase; margin-bottom: 8px;">Most Popular for Growing Clinics</span>
+              <h3>Dedicated RCM Pod</h3>
+              <div class="price-sub">Front Office + Billing + Reporting</div>
+              <p class="justified">
+                Combine daily insurance eligibility verification, prior authorizations, claim submission, denial management, and bi-weekly financial analytics at highly competitive monthly rates.
+              </p>
+            </div>
+            <a href="#contact" class="btn-pink" style="text-align: center;">Schedule Free Practice Audit</a>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <h3>À La Carte Solutions</h3>
+              <div class="price-sub">Credentialing, Audits &amp; Cleanup</div>
+              <p class="justified">
+                Ideal for solo practitioners launching an independent practice, enrolling in new insurance panels, or recovering aged accounts receivable through a targeted one-time practice audit.
+              </p>
+            </div>
+            <a href="#contact" class="btn-white">Inquire About À La Carte Rates</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Team Section -->
+  <section id="team" class="section section-lavender">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Leadership &amp; Specialists</span>
+        <h2 class="section-title display-title">Meet the Team Behind UMEED Care</h2>
+        <p class="section-sub">Clinical leadership paired with dedicated financial, technology, credentialing, and medical billing specialists.</p>
+      </div>
+
+      <!-- Featured CEO Spotlight -->
+      <div class="ceo-card">
+        <div class="ceo-avatar">
+          <div class="ceo-avatar-inner">
+            <span style="font-size: 34px; font-weight: 800; color: var(--purple);">MQ</span>
+            <span style="font-size: 12px; font-weight: 700; color: var(--pink); margin-top: 6px;">Dr. Misbha Qureshi</span>
+            <span style="font-size: 10px; color: var(--muted);">CEO Headshot</span>
+          </div>
+        </div>
+        <div>
+          <span style="display: inline-block; background: var(--lavender-bg); color: var(--pink); font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; text-transform: uppercase; margin-bottom: 10px;">Chief Executive Officer (CEO)</span>
+          <h3 style="font-size: 26px; font-weight: 800; color: var(--purple); margin-bottom: 10px;">Dr. Misbha Qureshi</h3>
+          <p class="justified" style="font-size: 14.5px; color: var(--ink);">
+            With over 20 years of clinical and behavioral health leadership experience, Dr. Misbha Qureshi founded UMEED Care &amp; Billing Solutions to bridge the gap between compassionate clinical care and sustainable practice operations. Having navigated the complexities of insurance paneling, clinical documentation, and outpatient practice growth firsthand, she leads UMEED Care with a steadfast commitment to ethical compliance, transparency, and clinician empowerment.
+          </p>
+        </div>
+      </div>
+
+      <!-- 7-Member Leadership & Operations Grid -->
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-initials">JQ</div>
+          <h3>Junaid Razaq Qureshi</h3>
+          <div class="team-role">Chief Financial Officer (CFO)</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">WA</div>
+          <h3>Wassam Abbasi</h3>
+          <div class="team-role">Chief Operating Officer (COO)</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">NI</div>
+          <h3>Nisar</h3>
+          <div class="team-role">Chief Technology Officer (CTO)</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">HA</div>
+          <h3>Hamad</h3>
+          <div class="team-role">Billing Consultant</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">DR</div>
+          <h3>Danish Rafique</h3>
+          <div class="team-role">Credentialing Specialist</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">SI</div>
+          <h3>Sanwal Irshad</h3>
+          <div class="team-role">Senior Billing Specialist</div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-initials">TQ</div>
+          <h3>Tuba Qureshi</h3>
+          <div class="team-role">Billing Specialist</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Frequently Asked Questions</span>
+        <h2 class="section-title display-title">Answers for Behavioral Health &amp; Outpatient Practices</h2>
+      </div>
+
+      <div class="faq-wrap">
+        <details class="faq-item" open>
+          <summary>
+            <span>Which EHR and practice management platforms does UMEED Care work with?</span>
+            <span style="color: var(--pink); font-size: 20px;">+</span>
+          </summary>
+          <p class="justified">
+            Our billing specialists integrate smoothly into your existing EHR system—including SimplePractice, TherapyNotes, Kareo/Tebra, Valant, TheraNest, AdvancedMD, and custom clearinghouse portals—so your clinicians can continue documenting sessions without workflow disruption.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Can you help clinicians transition off Headway, BetterHelp, or InGrowth into independent insurance panels?</span>
+            <span style="color: var(--pink); font-size: 20px;">+</span>
+          </summary>
+          <p class="justified">
+            Yes. Through our <a href="credentialing.html" style="color: var(--purple); font-weight: 700; text-decoration: underline;">Credentialing &amp; Enrollment service</a>, we set up your individual or group NPI, optimize your CAQH profile, enroll you directly with commercial payers, Medicare, and Medicaid, and manage your ongoing billing so you retain direct ownership of your client relationships and reimbursement rates.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>How does UMEED Care handle behavioral health telehealth modifiers and coding rules?</span>
+            <span style="color: var(--pink); font-size: 20px;">+</span>
+          </summary>
+          <p class="justified">
+            Our <a href="medical-coding.html" style="color: var(--purple); font-weight: 700; text-decoration: underline;">Medical Coding team</a> tracks payer-by-payer telehealth policies, ensuring accurate Place of Service codes (POS 02 vs. POS 10), modifiers (95, GT, 93), and interactive complexity add-on codes (90785) to support clean first-pass telehealth claim reimbursement.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>What happens during a Free Practice Audit?</span>
+            <span style="color: var(--pink); font-size: 20px;">+</span>
+          </summary>
+          <p class="justified">
+            We review a de-identified sample of your recent claims, denial logs, and aging A/R buckets to identify undercoding, missed modifier opportunities, and unworked rejections. You receive a clear written diagnostic report outlining recoverable revenue and competitive rate options.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-lavender">
+    <div class="container contact-grid">
+      <div>
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title display-title">Schedule Your Free Practice Audit &amp; Consultation</h2>
+        <p class="justified" style="font-size: 15px;">
+          Ready to reduce claim denials, streamline payer enrollment, or transition your practice into full billing independence? Reach out to our Timonium headquarters today for a confidential consultation and competitive rate proposal.
+        </p>
+
+        <div class="info-card">
+          <div class="info-block">
+            <div class="info-label">Direct Email</div>
+            <a href="mailto:info@umeed-care.com" style="font-size: 16px; font-weight: 700; color: var(--purple);">info@umeed-care.com</a>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Headquarters</div>
+            <p style="font-size: 14px;">[Insert Timonium Street Address], Timonium, Maryland &bull; Serving Practices Nationwide</p>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Website</div>
+            <p style="font-size: 14px;">umeed-care.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form action="mailto:info@umeed-care.com" method="post" enctype="text/plain">
+          <div class="form-row">
+            <div>
+              <label for="full_name" style="display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--purple); margin-bottom: 6px;">Full Name *</label>
+              <input type="text" id="full_name" name="full_name" required placeholder="Dr. Jane Doe" class="form-control" />
+            </div>
+            <div>
+              <label for="practice_name" style="display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--purple); margin-bottom: 6px;">Practice / Clinic Name *</label>
+              <input type="text" id="practice_name" name="practice_name" required placeholder="Hopeful Mind Behavioral Health" class="form-control" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="work_email" style="display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--purple); margin-bottom: 6px;">Work Email *</label>
+              <input type="email" id="work_email" name="work_email" required placeholder="doctor@yourpractice.com" class="form-control" />
+            </div>
+            <div>
+              <label for="phone" style="display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--purple); margin-bottom: 6px;">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(443) 000-0000" class="form-control" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service_interest">Primary Service of Interest</label>
+            <select id="service_interest" name="service_interest" class="form-control">
+              <option value="Full-Cycle Revenue Cycle Management">Full-Cycle Revenue Cycle Management (All 6 Pillars)</option>
+              <option value="Front Office Management">Front Office Management &amp; Eligibility</option>
+              <option value="Medical Billing">Medical Billing &amp; AR Recovery</option>
+              <option value="Medical Coding">Medical Coding (CPT / ICD-10 / Telehealth)</option>
+              <option value="Credentialing & Enrollment">Credentialing &amp; Payer Enrollment</option>
+              <option value="Practice Audit">Free Practice Audit &amp; Compliance Review</option>
+              <option value="Reports & Analytics">Financial Reports &amp; RCM Analytics</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">How Can We Help Your Practice?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your provider count, current EHR, or credentialing/billing goals..." class="form-control"></textarea>
+          </div>
+
+          <button type="submit" class="btn-pink" style="width: 100%; font-size: 15px;">
+            Request Free Practice Audit &amp; Competitive Rates
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="display-title" style="display: block; font-size: 24px; font-weight: 800; margin-bottom: 10px;">UMEED CARE</span>
+          <p style="font-size: 13px; color: var(--lavender); margin-bottom: 12px;">
+            Behavioral Health &amp; Outpatient Medical Billing Solutions founded on 20+ years of clinical experience.
+          </p>
+          <p style="font-size: 13px; font-weight: 600;">
+            &#9993; <a href="mailto:info@umeed-care.com" style="text-decoration: underline;">info@umeed-care.com</a>
+          </p>
+        </div>
+
+        <div>
+          <h4>RCM Services</h4>
+          <ul>
+            <li><a href="front-office.html">Front Office Management</a></li>
+            <li><a href="medical-billing.html">Medical Billing</a></li>
+            <li><a href="medical-coding.html">Medical Coding</a></li>
+            <li><a href="credentialing.html">Credentialing / Enrollment</a></li>
+            <li><a href="practice-audit.html">Practice Audit</a></li>
+            <li><a href="reports.html">Reports &amp; Analytics</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About UMEED Care</a></li>
+            <li><a href="#pricing">Competitive Pricing</a></li>
+            <li><a href="#team">Leadership &amp; Team</a></li>
+            <li><a href="#faq">Billing FAQs</a></li>
+            <li><a href="#contact">Schedule Free Audit</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Headquarters</h4>
+          <p style="font-size: 13px; color: var(--lavender); line-height: 1.7;">
+            [Insert Timonium Street Address]<br />
+            Timonium, Maryland, USA<br />
+            <a href="mailto:info@umeed-care.com" style="color: var(--white); font-weight: 600; text-decoration: underline;">info@umeed-care.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 UMEED Care &amp; Billing Solutions. All rights reserved.</span>
+        <span>HIPAA-Compliant Revenue Cycle Management</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
