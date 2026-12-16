@@ -1,130 +1,395 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Behavioral Health Medical Billing &amp; RCM Services | UMEED Care</title>
   <meta name="description" content="UMEED Care & Billing Solutions delivers specialized behavioral health medical billing, coding, credentialing, and revenue cycle management at competitive rates. Request a free practice audit." />
-  <meta name="keywords" content="behavioral health medical billing, mental health billing services, provider credentialing CAQH, outpatient RCM, practice audit, UMEED Care" />
   <link rel="canonical" href="https://umeed-care.com/" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Behavioral Health Medical Billing &amp; RCM Services | UMEED Care" />
-  <meta property="og:description" content="Streamlined medical billing, credentialing, coding, and practice audits led by 20+ years of behavioral health clinical authority." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://umeed-care.com/" />
 
   <!-- Google Fonts: Poppins & Courgette -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Courgette&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            umeed: {
-              purple: '#7D1F6C',
-              purpleDark: '#5E1551',
-              pink: '#F15B71',
-              pinkDark: '#D94359',
-              lavender: '#E1CFDD',
-              lavenderLight: '#F6EFF4',
-              ink: '#2D2A32',
-            }
-          },
-          fontFamily: {
-            sans: ['Poppins', 'sans-serif'],
-            script: ['Courgette', 'cursive'],
-            display: ['"Bobby Jones Soft"', '"Bobby Jones"', 'Poppins', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-
   <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-      color: #2D2A32;
+    :root {
+      --purple: #7D1F6C;
+      --purple-dark: #5E1551;
+      --pink: #F15B71;
+      --pink-dark: #D94359;
+      --lavender: #E1CFDD;
+      --lavender-bg: #F6EFF4;
+      --off-white: #FAF8FA;
+      --ink: #2D2A32;
+      --muted: #5A5463;
+      --white: #FFFFFF;
     }
-    .justified-copy {
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .justified {
       text-align: justify;
       hyphens: auto;
       -webkit-hyphens: auto;
     }
-    .font-bobby {
+
+    .display-title {
       font-family: 'Bobby Jones Soft', 'Bobby Jones', 'Poppins', sans-serif;
       letter-spacing: 0.02em;
     }
-  </style>
 
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "UMEED Care & Billing Solutions",
-    "url": "https://umeed-care.com/",
-    "email": "info@umeed-care.com",
-    "description": "Specialized behavioral health and outpatient medical billing, coding, credentialing, practice audits, and revenue cycle management.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "[Insert Timonium Street Address]",
-      "addressLocality": "Timonium",
-      "addressRegion": "MD",
-      "addressCountry": "US"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Dr. Misbha Qureshi",
-      "jobTitle": "Chief Executive Officer"
-    },
-    "areaServed": "United States"
-  }
-  </script>
-</head>
-<body class="bg-white antialiased selection:bg-[#F15B71] selection:text-white">
+    /* Top Bar */
+    .topbar {
+      background: var(--purple);
+      color: var(--white);
+      font-size: 13px;
+      padding: 9px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .topbar a {
+      color: var(--white);
+      font-weight: 500;
+    }
+    .topbar a:hover {
+      color: var(--lavender);
+    }
 
-  <!-- Top Utility Bar -->
-  <div class="bg-[#7D1F6C] text-white text-xs sm:text-sm py-2 px-4">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
-      <p class="font-medium tracking-wide">HIPAA-Compliant Behavioral Health &amp; Outpatient Revenue Cycle Partner</p>
-      <div class="flex items-center gap-4">
-        <a href="mailto:info@umeed-care.com" class="hover:text-[#E1CFDD] transition flex items-center gap-1.5">
-          <span>&#9993;</span> info@umeed-care.com
-        </a>
-        <span class="hidden sm:inline text-[#E1CFDD]">|</span>
-        <span class="hidden sm:inline text-[#E1CFDD]">Timonium, Maryland &bull; Nationwide US Support</span>
-      </div>
-    </div>
-  </div>
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--lavender);
+    }
+    .header-inner {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--purple), var(--pink));
+      color: var(--white);
+      font-weight: 800;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-name {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--purple);
+      line-height: 1.05;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--pink);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
 
-  <!-- Sticky Header & Navigation -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#E1CFDD]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <!-- Brand Logo -->
-      <a href="index.html" class="flex items-center gap-3 group">
-        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#7D1F6C] to-[#F15B71] flex items-center justify-center text-white font-bold text-xl shadow-sm">
-          UC
-        </div>
-        <div>
-          <span class="block text-xl font-extrabold tracking-tight text-[#7D1F6C] leading-none font-bobby">UMEED CARE</span>
-          <span class="block text-[11px] font-medium text-[#F15B71] tracking-wider uppercase mt-0.5">&amp; Billing Solutions</span>
-        </div>
-      </a>
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav a:hover {
+      color: var(--pink);
+    }
+    .nav-active {
+      color: var(--purple);
+      font-weight: 700;
+    }
 
-      <!-- Desktop Navigation -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#2D2A32]">
-        <a href="#top" class="text-[#7D1F6C] font-semibold">Home</a>
-        <a href="#about" class="hover:text-[#F15B71] transition">About Us</a>
+    .dropdown {
+      position: relative;
+      padding: 24px 0;
+    }
+    .dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 260px;
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 16px;
+      box-shadow: 0 14px 30px rgba(45, 42, 50, 0.1);
+      padding: 8px;
+      display: none;
+    }
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+    .dropdown-menu a {
+      display: block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      color: var(--purple);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .dropdown-menu a:hover {
+      background: var(--lavender-bg);
+      color: var(--pink);
+    }
 
-        <!-- Services Dropdown -->
-        <div class="relative group py-6">
-          <a href="#services" class="hover:text-[#F15B71] transition flex items-center gap-1">
-            Services <span class="text-xs">&#9662;</span>
-          </a>
-          <div class="absolute left-0 top-full w-72 bg-white border border-[#E1CFDD] rounded-2xl shadow-
+    .btn-primary {
+      display: inline-block;
+      background: var(--purple);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .btn-primary:hover {
+      background: var(--purple-dark);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      background: var(--white);
+      color: var(--purple);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      border: 2px solid var(--purple);
+      transition: all 0.2s ease;
+    }
+    .btn-outline:hover {
+      background: var(--lavender-bg);
+    }
+
+    .btn-pink {
+      display: inline-block;
+      background: var(--pink);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .btn-pink:hover {
+      background: var(--pink-dark);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F6EFF4 55%, #EADCE7 100%);
+      padding: 72px 0;
+      border-bottom: 1px solid var(--lavender);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--purple);
+      margin-bottom: 18px;
+    }
+    .dot-pink {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--pink);
+    }
+    .hero h1 {
+      font-size: 40px;
+      line-height: 1.18;
+      font-weight: 800;
+      color: var(--purple);
+      margin-bottom: 16px;
+    }
+    .hero-script {
+      font-family: 'Courgette', cursive;
+      font-size: 21px;
+      color: var(--pink);
+      margin-bottom: 16px;
+    }
+    .hero p.lead {
+      font-size: 15.5px;
+      color: var(--ink);
+      margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border: 1px solid var(--lavender);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: 0 18px 40px rgba(125, 31, 108, 0.08);
+    }
+    .hero-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--lavender);
+    }
+    .metric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .metric-box {
+      background: var(--lavender-bg);
+      border: 1px solid var(--lavender);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .metric-val {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--purple);
+    }
+    .metric-val.pink {
+      color: var(--pink);
+    }
+    .metric-lbl {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .hero-banner-note {
+      background: var(--purple);
+      color: var(--white);
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 12.5px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 76px 0;
+    }
+    .section-alt {
+      background: var(--off-white);
+      border-top: 1px solid var(--lavender);
+      border-bottom: 1px solid var(--lavender);
+    }
+    .section-lavender {
+      background: var(--lavender-bg);
+      border-top: 1px solid var(--lavender);
+      border-bottom: 1px solid var(--lavender);
+    }
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px auto;
+    }
+    .section-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--pink);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--purple);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+    .section-sub {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    /* About Grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .feature-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .feature-
