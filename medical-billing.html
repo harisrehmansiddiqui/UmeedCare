@@ -3,1020 +3,265 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Medical Billing &amp; Revenue Cycle Efficiency | UMEED Care</title>
-  <meta name="description" content="Umeed Care simplifies the medical billing revenue cycle for healthcare providers—from patient demographics and charge capture to claim adjudication, payment posting, and denial management." />
-  <link rel="canonical" href="https://umeed-care.com/medical-billing/" />
+  <title>Medical Billing &amp; Revenue Cycle Services | UMEED Care</title>
+  <meta name="description" content="Accelerate reimbursements and reduce claim denials with UMEED Care's end-to-end medical billing, charge capture, payment posting, and A/R management." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="[https://umeed-care.com/medical-billing.html](https://umeed-care.com/medical-billing.html)" />
+  <meta property="og:title" content="Medical Billing &amp; Revenue Cycle Services | UMEED Care" />
+  <meta property="og:description" content="End-to-end claim scrubbing, electronic submission, ERA/EOB posting, denial appeals, and A/R recovery." />
+  <meta property="og:url" content="[https://umeed-care.com/medical-billing.html](https://umeed-care.com/medical-billing.html)" />
 
-  <!-- Google Fonts: Poppins & Courgette -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Courgette&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "[https://schema.org](https://schema.org)",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Medical Billing Services",
+        "provider": { "@type": "ProfessionalService", "name": "UMEED Care & Billing Solutions" },
+        "areaServed": "United States",
+        "description": "Full-lifecycle medical billing including charge entry, claim scrubbing, clearinghouse submission, payment posting, denial management, appeals, and aged A/R recovery."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "[https://umeed-care.com/](https://umeed-care.com/)" },
+          { "@type": "ListItem", "position": 2, "name": "Medical Billing", "item": "[https://umeed-care.com/medical-billing.html](https://umeed-care.com/medical-billing.html)" }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
+    @font-face { font-family: 'Bobby Jones'; src: local('Bobby Jones Soft'), url('assets/fonts/BobbyJonesSoft.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Courgette'; src: local('Courgette Regular'), url('assets/fonts/Courgette-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Poppins'; src: local('Poppins Regular'), url('assets/fonts/Poppins-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Poppins'; src: local('Poppins SemiBold'), url('assets/fonts/Poppins-SemiBold.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Poppins'; src: local('Poppins Bold'), url('assets/fonts/Poppins-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
     :root {
-      --purple: #7D1F6C;
-      --purple-dark: #5E1551;
-      --pink: #F15B71;
-      --pink-dark: #D94359;
-      --lavender: #E1CFDD;
-      --lavender-bg: #F6EFF4;
-      --off-white: #FAF8FA;
-      --ink: #2D2A32;
-      --muted: #5A5463;
-      --white: #FFFFFF;
+      --purple: #7D1F6C; --purple-dark: #5B144E; --pink: #F15B71; --pink-dark: #D94359;
+      --lavender: #E1CFDD; --lavender-soft: #F7F1F6; --lavender-tint: #FCF9FB;
+      --ink: #241922; --muted: #5A4B57; --white: #FFFFFF; --border: rgba(125, 31, 108, 0.14);
+      --shadow-sm: 0 8px 24px rgba(125, 31, 108, 0.07); --shadow-md: 0 18px 42px rgba(125, 31, 108, 0.12);
+      --font-display: 'Bobby Jones', 'Trebuchet MS', sans-serif;
+      --font-script: 'Courgette', Georgia, cursive;
+      --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
     }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--ink); background: var(--white); line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 84px 0; }
+    .section-lavender { background: linear-gradient(180deg, var(--lavender-soft) 0%, var(--lavender-tint) 100%); }
+    .eyebrow { display: inline-block; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; color: var(--pink); background: rgba(241, 91, 113, 0.1); padding: 6px 14px; border-radius: 999px; margin-bottom: 12px; }
+    .display-title { font-family: var(--font-display); color: var(--purple); line-height: 1.15; }
+    .script-accent { font-family: var(--font-script); color: var(--pink); font-size: 1.32rem; display: block; margin-bottom: 14px; }
+    .justified-copy { text-align: justify; color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 0.94rem; cursor: pointer; border: none; transition: all 0.25s; }
+    .btn-primary { background: linear-gradient(135deg, var(--pink), var(--pink-dark)); color: var(--white); box-shadow: 0 10px 24px rgba(241, 91, 113, 0.3); }
+    .btn-primary:hover { transform: translateY(-2px); }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+    .brand-logo { display: flex; align-items: center; gap: 12px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 13px; background: linear-gradient(135deg, var(--purple), var(--pink)); color: var(--white); display: grid; place-items: center; font-family: var(--font-display); font-size: 1.35rem; }
+    .brand-text strong { font-family: var(--font-display); font-size: 1.4rem; color: var(--purple); display: block; line-height: 1.1; }
+    .brand-text span { font-size: 0.72rem; font-weight: 600; color: var(--pink); text-transform: uppercase; letter-spacing: 0.08em; }
+    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:hover, .nav-links a.active { color: var(--purple); font-weight: 600; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    .sub-hero { padding: 72px 0 84px; background: radial-gradient(circle at 12% 20%, rgba(225,207,221,0.5), transparent 45%), var(--white); }
+    .breadcrumb { font-size: 0.84rem; color: var(--muted); margin-bottom: 16px; }
+    .breadcrumb a { color: var(--purple); font-weight: 600; }
+    .sub-hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: center; }
+    .sub-hero h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); margin-bottom: 12px; }
+    .hero-banner-card { position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--purple), var(--pink)); box-shadow: var(--shadow-md); border: 5px solid var(--white); }
+    .hero-banner-card img { width: 100%; height: 100%; object-fit: cover; position: relative; z-index: 1; }
+    .hero-banner-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 28px; color: var(--white); }
 
-    body {
-      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--ink);
-      background-color: var(--white);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
+    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+    .info-card { background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 28px 24px; box-shadow: var(--shadow-sm); }
+    .info-card h3 { font-size: 1.14rem; color: var(--purple); margin-bottom: 10px; }
+    .checklist-box { background: var(--white); border: 1px solid var(--border); border-radius: 22px; padding: 36px; box-shadow: var(--shadow-sm); }
+    .checklist { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; margin-top: 20px; }
+    .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.95rem; }
+    .checklist li::before { content: '✓'; color: var(--pink); font-weight: 700; }
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+    .form-wrap { max-width: 780px; margin: 0 auto; background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 40px; box-shadow: var(--shadow-md); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label { font-size: 0.85rem; font-weight: 600; color: var(--purple-dark); }
+    .form-group input, .form-group textarea { padding: 12px 15px; border-radius: 12px; border: 1.5px solid rgba(125,31,108,0.2); font-family: var(--font-body); font-size: 0.94rem; background: var(--lavender-tint); }
+    .hp-trap { position: absolute; left: -9999px; }
+    .phi-notice { font-size: 0.8rem; color: var(--muted); background: var(--lavender-soft); padding: 10px 14px; border-radius: 10px; margin-top: 14px; }
 
-    .container {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+    footer { background: var(--purple-dark); color: rgba(255,255,255,0.88); padding: 44px 0 24px; margin-top: 40px; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 0.88rem; }
 
-    .justified {
-      text-align: justify;
-      hyphens: auto;
-      -webkit-hyphens: auto;
-    }
-
-    .display-title {
-      font-family: 'Bobby Jones Soft', 'Bobby Jones', 'Poppins', sans-serif;
-      letter-spacing: 0.02em;
-    }
-
-    /* Top Bar */
-    .topbar {
-      background: var(--purple);
-      color: var(--white);
-      font-size: 13px;
-      padding: 9px 0;
-    }
-    .topbar-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .topbar a {
-      color: var(--white);
-      font-weight: 500;
-    }
-    .topbar a:hover {
-      color: var(--lavender);
-    }
-
-    /* Header */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.97);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--lavender);
-    }
-    .header-inner {
-      height: 78px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--purple), var(--pink));
-      color: var(--white);
-      font-weight: 800;
-      font-size: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .brand-name {
-      display: block;
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--purple);
-      line-height: 1.05;
-    }
-    .brand-sub {
-      display: block;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--pink);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-top: 2px;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    .nav a:hover {
-      color: var(--pink);
-    }
-    .nav-active {
-      color: var(--purple);
-      font-weight: 700;
-    }
-
-    .dropdown {
-      position: relative;
-      padding: 24px 0;
-    }
-    .dropdown-menu {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      width: 260px;
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      border-radius: 16px;
-      box-shadow: 0 14px 30px rgba(45, 42, 50, 0.1);
-      padding: 8px;
-      display: none;
-    }
-    .dropdown:hover .dropdown-menu {
-      display: block;
-    }
-    .dropdown-menu a {
-      display: block;
-      padding: 10px 14px;
-      border-radius: 10px;
-      color: var(--purple);
-      font-size: 13px;
-      font-weight: 600;
-    }
-    .dropdown-menu a:hover {
-      background: var(--lavender-bg);
-      color: var(--pink);
-    }
-
-    .btn-primary {
-      display: inline-block;
-      background: var(--purple);
-      color: var(--white);
-      font-weight: 600;
-      font-size: 14px;
-      padding: 13px 26px;
-      border-radius: 999px;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s ease;
-    }
-    .btn-primary:hover {
-      background: var(--purple-dark);
-    }
-
-    .btn-outline {
-      display: inline-block;
-      background: var(--white);
-      color: var(--purple);
-      font-weight: 600;
-      font-size: 14px;
-      padding: 12px 26px;
-      border-radius: 999px;
-      border: 2px solid var(--purple);
-      transition: all 0.2s ease;
-    }
-    .btn-outline:hover {
-      background: var(--lavender-bg);
-    }
-
-    .btn-pink {
-      display: inline-block;
-      background: var(--pink);
-      color: var(--white);
-      font-weight: 700;
-      font-size: 14px;
-      padding: 14px 28px;
-      border-radius: 12px;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s ease;
-    }
-    .btn-pink:hover {
-      background: var(--pink-dark);
-    }
-
-    /* Breadcrumb */
-    .breadcrumb {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-    .breadcrumb a:hover {
-      color: var(--pink);
-    }
-    .breadcrumb span.current {
-      color: var(--pink);
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, #FFFFFF 0%, #F6EFF4 55%, #EADCE7 100%);
-      padding: 68px 0 76px 0;
-      border-bottom: 1px solid var(--lavender);
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.95fr;
-      gap: 44px;
-      align-items: center;
-    }
-    .eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      padding: 6px 16px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--purple);
-      margin-bottom: 16px;
-    }
-    .dot-pink {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--pink);
-    }
-    .hero h1 {
-      font-size: 38px;
-      line-height: 1.2;
-      font-weight: 800;
-      color: var(--purple);
-      margin-bottom: 14px;
-    }
-    .hero-script {
-      font-family: 'Courgette', cursive;
-      font-size: 20px;
-      color: var(--pink);
-      margin-bottom: 16px;
-    }
-    .hero p.lead {
-      font-size: 15.5px;
-      color: var(--ink);
-      margin-bottom: 14px;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 24px;
-    }
-
-    /* Hero Right Highlights Card */
-    .value-stack {
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      border-radius: 24px;
-      padding: 28px;
-      box-shadow: 0 18px 40px rgba(125, 31, 108, 0.08);
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .value-item {
-      background: var(--lavender-bg);
-      border: 1px solid var(--lavender);
-      border-radius: 16px;
-      padding: 18px 20px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-    .value-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--purple);
-      color: var(--white);
-      font-weight: 800;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .value-icon.pink {
-      background: var(--pink);
-    }
-    .value-item h3 {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--purple);
-      margin-bottom: 4px;
-    }
-    .value-item p {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    /* Sections */
-    .section {
-      padding: 76px 0;
-    }
-    .section-alt {
-      background: var(--off-white);
-      border-top: 1px solid var(--lavender);
-      border-bottom: 1px solid var(--lavender);
-    }
-    .section-lavender {
-      background: var(--lavender-bg);
-      border-top: 1px solid var(--lavender);
-      border-bottom: 1px solid var(--lavender);
-    }
-    .section-header {
-      text-align: center;
-      max-width: 740px;
-      margin: 0 auto 48px auto;
-    }
-    .section-tag {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--pink);
-      margin-bottom: 8px;
-    }
-    .section-title {
-      font-size: 32px;
-      font-weight: 800;
-      color: var(--purple);
-      line-height: 1.25;
-      margin-bottom: 12px;
-    }
-    .section-sub {
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    /* 8-Step Expertise Grid */
-    .expertise-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-    .expertise-card {
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      border-radius: 22px;
-      padding: 28px;
-      box-shadow: 0 8px 20px rgba(45, 42, 50, 0.03);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .expertise-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 28px rgba(125, 31, 108, 0.08);
-    }
-    .card-num {
-      width: 40px;
-      height: 40px;
-      border-radius: 11px;
-      background: var(--purple);
-      color: var(--white);
-      font-weight: 800;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-    }
-    .card-num.pink {
-      background: var(--pink);
-    }
-    .expertise-card h3 {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--purple);
-      margin-bottom: 10px;
-    }
-    .expertise-card p {
-      font-size: 14px;
-      color: var(--ink);
-      line-height: 1.65;
-    }
-
-    /* Why Choose Us Layout */
-    .why-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 44px;
-      align-items: start;
-    }
-    .why-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .why-item {
-      background: var(--lavender-bg);
-      border: 1px solid var(--lavender);
-      border-radius: 18px;
-      padding: 18px 20px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-    .check-badge {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--pink);
-      color: var(--white);
-      font-size: 13px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-    .why-item p {
-      font-size: 14px;
-      color: var(--ink);
-      line-height: 1.6;
-    }
-
-    /* Consultation Card */
-    .consult-card {
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      border-radius: 24px;
-      padding: 32px;
-      box-shadow: 0 18px 40px rgba(125, 31, 108, 0.08);
-    }
-    .form-group {
-      margin-bottom: 15px;
-    }
-    .form-group label {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--purple);
-      margin-bottom: 6px;
-    }
-    .form-control {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--lavender);
-      font-family: inherit;
-      font-size: 14px;
-      color: var(--ink);
-      background: var(--white);
-    }
-    .form-control:focus {
-      outline: none;
-      border-color: var(--purple);
-    }
-
-    /* Related Services Cross-Link Bar */
-    .related-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    .related-card {
-      background: var(--white);
-      border: 1px solid var(--lavender);
-      border-radius: 18px;
-      padding: 22px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-    .related-card:hover {
-      border-color: var(--purple);
-      transform: translateY(-2px);
-    }
-    .related-tag {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--pink);
-      text-transform: uppercase;
-    }
-    .related-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--purple);
-      margin-top: 6px;
-    }
-
-    /* Footer */
-    .footer {
-      background: var(--purple);
-      color: var(--white);
-      padding: 52px 0 26px 0;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr 1fr 1.1fr;
-      gap: 32px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-    }
-    .footer h4 {
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--pink);
-      margin-bottom: 14px;
-    }
-    .footer ul {
-      list-style: none;
-    }
-    .footer li {
-      margin-bottom: 8px;
-      font-size: 13.5px;
-      color: var(--lavender);
-    }
-    .footer li a:hover {
-      color: var(--white);
-    }
-    .footer-bottom {
-      padding-top: 20px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--lavender);
-    }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .hero-grid, .why-grid {
-        grid-template-columns: 1fr;
-      }
-      .expertise-grid, .related-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .nav {
-        display: none;
-      }
-    }
-    @media (max-width: 600px) {
-      .expertise-grid, .related-grid, .footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .hero h1 {
-        font-size: 30px;
-      }
+    @media (max-width: 900px) {
+      .sub-hero-grid, .cards-grid, .checklist, .form-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Utility Bar -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span>HIPAA-Compliant Behavioral Health &amp; Outpatient Revenue Cycle Partner</span>
-      <div>
-        <a href="mailto:info@umeed-care.com">&#9993; info@umeed-care.com</a>
-        <span style="margin: 0 10px; opacity: 0.6;">|</span>
-        <span>Timonium, Maryland &bull; Nationwide US Support</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Sticky Header -->
-  <header class="header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
         <div class="brand-mark">UC</div>
-        <div>
-          <span class="brand-name display-title">UMEED CARE</span>
-          <span class="brand-sub">&amp; Billing Solutions</span>
+        <div class="brand-text">
+          <strong>UMEED Care</strong>
+          <span>Billing &amp; RCM Solutions</span>
         </div>
       </a>
-
-      <nav class="nav">
-        <a href="index.html">Home</a>
-        <a href="index.html#about">About Us</a>
-        <div class="dropdown">
-          <a href="index.html#services" class="nav-active">Services &#9662;</a>
-          <div class="dropdown-menu">
-            <a href="front-office.html">Front Office Management</a>
-            <a href="medical-billing.html">Medical Billing</a>
-            <a href="medical-coding.html">Medical Coding</a>
-            <a href="credentialing.html">Credentialing / Enrollment</a>
-            <a href="practice-audit.html">Practice Audit</a>
-            <a href="reports.html">Reports &amp; Analytics</a>
-          </div>
-        </div>
-        <a href="index.html#pricing">Pricing</a>
-        <a href="index.html#team">Our Team</a>
-        <a href="#consultation">Contact</a>
-      </nav>
-
-      <a href="#consultation" class="btn-primary">Free Practice Audit</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="front-office.html">Front Office</a></li>
+        <li><a href="medical-billing.html" class="active">Medical Billing</a></li>
+        <li><a href="medical-coding.html">Medical Coding</a></li>
+        <li><a href="credentialing.html">Credentialing</a></li>
+        <li><a href="practice-audit.html">Practice Audit</a></li>
+        <li><a href="reports.html">Reports</a></li>
+      </ul>
+      <a href="#consult" class="btn btn-primary" style="padding: 10px 20px;">Get Started</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <nav class="breadcrumb">
-          <a href="index.html">Home</a>
-          <span>/</span>
-          <a href="index.html#services">Services</a>
-          <span>/</span>
-          <span class="current">Medical Billing</span>
-        </nav>
-
-        <div class="eyebrow-pill">
-          <span class="dot-pink"></span>
-          <span>Pillar 02 &bull; End-to-End Revenue Cycle Management</span>
-        </div>
-
-        <h1 class="display-title">
-          Enhancing Revenue Cycle Efficiency with Umeed Care
-        </h1>
-
-        <p class="hero-script">
-          Seamless claim management and timely reimbursements for thriving healthcare practices.
-        </p>
-
-        <p class="lead justified">
-          Umeed Care's medical billing process is intricately designed to simplify the revenue cycle for healthcare providers, ensuring accuracy, efficiency, and timely reimbursements. From patient demographics to denial management, each step plays a crucial role in maintaining a healthy revenue cycle.
-        </p>
-
-        <p class="lead justified">
-          Our comprehensive approach—combining skilled specialists, revenue-focused strategies, and a commitment to punctuality—makes Umeed Care the ideal choice for optimizing your medical billing operations at highly competitive rates.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#consultation" class="btn-primary">Schedule Free Consultation</a>
-          <a href="index.html#services" class="btn-outline">&larr; Explore All 6 Pillars</a>
-        </div>
-      </div>
-
-      <!-- Right Column: 3 Core Value Cards -->
-      <div class="value-stack">
-        <div class="value-item">
-          <div class="value-icon">01</div>
-          <div>
-            <h3>Optimized RCM</h3>
-            <p class="justified">
-              Umeed Care optimizes the revenue cycle end-to-end to accelerate patient intake, expedite claims, and maximize collections—resulting in stronger cash flow, lower administrative expenses, and satisfied patients.
-            </p>
-          </div>
-        </div>
-
-        <div class="value-item">
-          <div class="value-icon pink">02</div>
-          <div>
-            <h3>Increased Revenue</h3>
-            <p class="justified">
-              Our billing specialists work closely with clinics and providers to ensure claims are submitted accurately and on time, supporting full, consistent reimbursements and sustainable long-term revenue growth.
-            </p>
-          </div>
-        </div>
-
-        <div class="value-item">
-          <div class="value-icon">03</div>
-          <div>
-            <h3>Fast Claim Processing</h3>
-            <p class="justified">
-              As a specialized medical billing partner, we structure our workflows to accelerate provider cash flow—identifying bottlenecks delaying payments and utilizing clean electronic claim processing for faster payouts.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Our Expertise in Medical Billing Services (8-Step Workflow Grid) -->
-  <section class="section section-alt">
+  <section class="sub-hero">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">8-Step Medical Billing Workflow</span>
-        <h2 class="section-title display-title">Our Expertise in Medical Billing Services</h2>
-        <p class="section-sub">
-          Every phase of your claim lifecycle is tracked, verified, and reconciled by dedicated specialists.
-        </p>
-      </div>
-
-      <div class="expertise-grid">
-        <!-- 01: Patient Demographics -->
-        <article class="expertise-card">
-          <div class="card-num">01</div>
-          <h3>Patient Demographics</h3>
-          <p class="justified">
-            Our process starts with accurate collection of patient demographics along with complete personal and insurance policy details during the registration process.
+      <div class="breadcrumb"><a href="index.html">Home</a> / Core Services / Medical Billing</div>
+      <div class="sub-hero-grid">
+        <div>
+          <span class="eyebrow">End-to-End Claim Lifecycle</span>
+          <h1 class="display-title">Medical Billing Services</h1>
+          <span class="script-accent">Faster reimbursements, cleaner claims, and relentless A/R recovery.</span>
+          <p class="justified-copy" style="margin-bottom: 26px;">
+            UMEED Care manages your complete billing cycle across Medicare, Medicaid, and commercial insurers. From daily charge entry and multi-point claim scrubbing to ERA/EOB reconciliation, denial appeals, and aged accounts receivable recovery, our specialists ensure predictable cash flow without administrative burden.
           </p>
-        </article>
+          <a href="#consult" class="btn btn-primary">Schedule a Billing Review</a>
+        </div>
 
-        <!-- 02: Charge Capture -->
-        <article class="expertise-card">
-          <div class="card-num pink">02</div>
-          <h3>Charge Capture</h3>
-          <p class="justified">
-            This step includes comprehensive recording and capture of all billable services delivered during patient encounters, ensuring no earned revenue is overlooked.
-          </p>
-        </article>
-
-        <!-- 03: Medical Coding -->
-        <article class="expertise-card">
-          <div class="card-num">03</div>
-          <h3>Medical Coding</h3>
-          <p class="justified">
-            Precise medical codes for services, diagnoses, and procedures are assigned in strict compliance with current CPT, ICD-10, and payer coding guidelines.
-          </p>
-        </article>
-
-        <!-- 04: Generation of Claims -->
-        <article class="expertise-card">
-          <div class="card-num pink">04</div>
-          <h3>Generation of Claims</h3>
-          <p class="justified">
-            We generate accurate, scrubbed, and detailed insurance claims based on verified clinical and coded information for prompt electronic submission to payers.
-          </p>
-        </article>
-
-        <!-- 05: Claim Adjudication -->
-        <article class="expertise-card">
-          <div class="card-num">05</div>
-          <h3>Claim Adjudication</h3>
-          <p class="justified">
-            The progress of every submitted claim is actively tracked and monitored, with payer edits and processing issues addressed promptly to support smooth adjudication.
-          </p>
-        </article>
-
-        <!-- 06: Payment Posting -->
-        <article class="expertise-card">
-          <div class="card-num pink">06</div>
-          <h3>Payment Posting</h3>
-          <p class="justified">
-            Accurate posting of ERA/EOB payments received from insurance carriers as well as patient balances keeps every patient ledger and financial record reconciled.
-          </p>
-        </article>
-
-        <!-- 07: Denial Management -->
-        <article class="expertise-card">
-          <div class="card-num">07</div>
-          <h3>Denial Management</h3>
-          <p class="justified">
-            Claim denials are identified and resolved rapidly by correcting errors, evaluating root causes, and resubmitting or appealing claims for proper reimbursement.
-          </p>
-        </article>
-
-        <!-- 08: Follow-Up and Patient Billing -->
-        <article class="expertise-card">
-          <div class="card-num pink">08</div>
-          <h3>Follow-Up and Patient Billing</h3>
-          <p class="justified">
-            We produce clear, accurate patient statements detailing balances owed and conduct courteous, timely follow-ups to support steady patient collections.
-          </p>
-        </article>
-
-        <!-- 09: Direct CTA Card -->
-        <article class="expertise-card" style="background: linear-gradient(135deg, var(--purple), var(--purple-dark)); color: var(--white); display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <span style="display: inline-block; background: var(--pink); color: var(--white); font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; text-transform: uppercase; margin-bottom: 14px;">
-              Competitive Rates
-            </span>
-            <h3 style="color: var(--white); font-size: 20px; margin-bottom: 10px;">
-              Ready to Accelerate Your Collections?
-            </h3>
-            <p class="justified" style="color: var(--lavender); font-size: 13.5px;">
-              Let our medical billing consultants audit your current claim workflow and share a transparent, competitive rate proposal tailored to your practice.
-            </p>
+        <div class="hero-banner-card">
+          <img src="assets/hero-medical-billing.webp" alt="Medical billing specialists reconciling claims and ERA payments" width="500" height="375" />
+          <div class="hero-banner-fallback">
+            <span class="script-accent" style="color: #FFE3EC;">Predictable Cash Flow</span>
+            <strong style="font-family: var(--font-display); font-size: 1.65rem;">Clean Claims &amp; Rapid Appeals</strong>
           </div>
-          <div style="padding-top: 20px;">
-            <a href="#consultation" class="btn-pink" style="display: block; text-align: center;">Schedule Free Consultation</a>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Why Choose Umeed Care + Consultation Form -->
-  <section id="consultation" class="section">
-    <div class="container why-grid">
-      <div>
-        <span class="section-tag">Why Choose Us</span>
-        <h2 class="section-title display-title">Umeed Care Medical Billing Consultants Get You Paid On Time</h2>
-        <p class="justified" style="font-size: 15px; color: var(--muted); margin-bottom: 24px;">
-          Our consultants combine deep healthcare billing expertise, trained coders, and punctual claim execution to protect your revenue and elevate patient satisfaction.
-        </p>
+  <section class="section section-lavender">
+    <div class="container">
+      <span class="eyebrow">Revenue Cycle Execution</span>
+      <h2 class="display-title" style="font-size: 2.2rem; margin-bottom: 10px;">How We Maximize Your Practice Collections</h2>
+      <p class="justified-copy" style="max-width: 780px;">
+        We work directly inside your existing EHR or clearinghouse to eliminate submission bottlenecks and recover every dollar your clinicians earn.
+      </p>
 
-        <div class="why-list">
-          <div class="why-item">
-            <div class="check-badge">&#10003;</div>
-            <p class="justified">
-              <strong>Skilled Medical Billing Specialists:</strong> Umeed Care offers a dedicated team well-versed in the complexities of healthcare administration, payer rules, and behavioral health billing requirements.
-            </p>
-          </div>
-
-          <div class="why-item">
-            <div class="check-badge">&#10003;</div>
-            <p class="justified">
-              <strong>Revenue-Focused Best Practices:</strong> Our primary goal is to grow your net collections—refining your billing workflow to reduce rejections and accelerate reimbursements.
-            </p>
-          </div>
-
-          <div class="why-item">
-            <div class="check-badge">&#10003;</div>
-            <p class="justified">
-              <strong>Trained Coding Precision:</strong> Umeed Care works with trained coders to support accurate CPT and ICD-10 code assignment, lowering the risk of preventable claim denials.
-            </p>
-          </div>
-
-          <div class="why-item">
-            <div class="check-badge">&#10003;</div>
-            <p class="justified">
-              <strong>Punctual Claim Submission:</strong> Medical billing requires strict discipline. Umeed Care prioritizes timely daily claim submission, resulting in faster payouts and healthier cash flow.
-            </p>
-          </div>
-
-          <div class="why-item">
-            <div class="check-badge">&#10003;</div>
-            <p class="justified">
-              <strong>Patient-Centered Billing Clarity:</strong> We recognize the importance of patient trust. Our billing operations deliver clear, accurate statements that improve the overall patient experience.
-            </p>
-          </div>
+      <div class="cards-grid">
+        <div class="info-card">
+          <h3>Charge Entry &amp; Claim Scrubbing</h3>
+          <p class="justified-copy">Every encounter is audited for accurate CPT, ICD-10, modifier, and Place of Service codes before daily electronic clearinghouse submission—preventing avoidable front-end rejections.</p>
+        </div>
+        <div class="info-card">
+          <h3>ERA/EOB Payment Posting</h3>
+          <p class="justified-copy">Line-by-line reconciliation of electronic remittance advice and paper EOBs, verifying contractual allowed amounts, identifying payer underpayments, and routing secondary claims promptly.</p>
+        </div>
+        <div class="info-card">
+          <h3>Denial Management &amp; A/R Recovery</h3>
+          <p class="justified-copy">Immediate root-cause investigation of denied or stalled claims, formal appeal submissions with supporting documentation, and systematic follow-up on 30/60/90+ day balances.</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Consultation Form -->
-      <div class="consult-card">
-        <span class="section-tag">Get Started Today</span>
-        <h3 class="display-title" style="font-size: 24px; color: var(--purple); margin-bottom: 8px;">
-          Schedule Free Consultation
-        </h3>
-        <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 20px;">
-          Connect with our medical billing team for a complimentary revenue cycle review and competitive rate quote.
-        </p>
+  <section class="section">
+    <div class="container">
+      <div class="checklist-box">
+        <span class="eyebrow">Full-Service Scope</span>
+        <h2 class="display-title" style="font-size: 2rem;">Medical Billing Deliverables Included</h2>
+        <ul class="checklist">
+          <li>Daily charge capture &amp; encounter audit</li>
+          <li>Electronic &amp; paper claim submission (CMS-1500)</li>
+          <li>24-hour clearinghouse rejection resolution</li>
+          <li>Automated ERA &amp; manual EOB payment posting</li>
+          <li>Secondary &amp; tertiary insurance crossover billing</li>
+          <li>Root-cause denial analysis &amp; formal payer appeals</li>
+          <li>Overlapping claim &amp; duplicate billing resolution</li>
+          <li>Patient statement generation &amp; billing support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-        <form action="mailto:info@umeed-care.com" method="post" enctype="text/plain">
-          <div class="form-group">
-            <label for="full_name">Full Name *</label>
-            <input type="text" id="full_name" name="full_name" required placeholder="Dr. Jane Doe" class="form-control" />
+  <section id="consult" class="section section-lavender">
+    <div class="container">
+      <div class="form-wrap">
+        <span class="eyebrow">Free Consultation</span>
+        <h2 class="display-title" style="font-size: 2rem; margin-bottom: 8px;">Request a Medical Billing Proposal</h2>
+        <p class="justified-copy" style="margin-bottom: 24px;">Share your practice profile and current billing volume to receive a customized RCM proposal.</p>
+
+        <form class="service-consult-form" novalidate>
+          <div class="hp-trap" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off" /></div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" name="fullName" required placeholder="Dr. Jane Doe" />
+            </div>
+            <div class="form-group">
+              <label>Practice Name *</label>
+              <input type="text" name="practiceName" required placeholder="Your Clinic Name" />
+            </div>
+            <div class="form-group">
+              <label>Work Email *</label>
+              <input type="email" name="workEmail" required placeholder="you@practice.com" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" name="phoneNumber" required placeholder="(410) 555-0199" />
+            </div>
+            <div class="form-group full">
+              <label>Service Selected</label>
+              <input type="text" name="serviceInterest" value="Medical Billing" readonly />
+            </div>
+            <div class="form-group full">
+              <label>Practice Details &amp; EHR Platform</label>
+              <textarea name="practiceNotes" rows="3" placeholder="Tell us your specialty, clinician count, and current EHR..."></textarea>
+            </div>
           </div>
-
-          <div class="form-group">
-            <label for="practice_name">Practice / Clinic Name *</label>
-            <input type="text" id="practice_name" name="practice_name" required placeholder="Hopeful Mind Behavioral Health" class="form-control" />
-          </div>
-
-          <div class="form-group">
-            <label for="work_email">Work Email *</label>
-            <input type="email" id="work_email" name="work_email" required placeholder="doctor@yourpractice.com" class="form-control" />
-          </div>
-
-          <div class="form-group">
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" placeholder="(443) 000-0000" class="form-control" />
-          </div>
-
-          <div class="form-group">
-            <label for="billing_scope">Medical Billing Needs</label>
-            <select id="billing_scope" name="billing_scope" class="form-control">
-              <option value="End-to-End Medical Billing">End-to-End Medical Billing &amp; RCM</option>
-              <option value="Denial Management & AR Recovery">Denial Management &amp; Aged A/R Recovery</option>
-              <option value="Charge Capture & Claim Submission">Charge Capture, Claim Submission &amp; Payment Posting</option>
-              <option value="Combined Medical Billing + Credentialing">Combined Medical Billing + Payer Credentialing</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="notes">Practice Details / EHR System</label>
-            <textarea id="notes" name="notes" rows="3" placeholder="Tell us about your provider count, current EHR, or monthly claim volume..." class="form-control"></textarea>
-          </div>
-
-          <button type="submit" class="btn-pink" style="width: 100%; font-size: 15px;">
-            Schedule Free Consultation
-          </button>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">Send Consultation Request</button>
+          <p class="phi-notice"><strong>HIPAA Privacy Notice:</strong> Do not include patient names, dates of birth, SSNs, or member IDs in this form.</p>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Related Services Cross-Link Bar -->
-  <section class="section section-lavender" style="padding: 52px 0;">
-    <div class="container">
-      <h2 class="display-title" style="font-size: 22px; color: var(--purple); margin-bottom: 20px;">
-        Explore Complementary Revenue Cycle Services
-      </h2>
-      <div class="related-grid">
-        <a href="front-office.html" class="related-card">
-          <div class="related-tag">Pillar 01</div>
-          <div class="related-title">Explore Front Office Management &rarr;</div>
-        </a>
-        <a href="medical-coding.html" class="related-card">
-          <div class="related-tag">Pillar 03</div>
-          <div class="related-title">Explore Medical Coding &rarr;</div>
-        </a>
-        <a href="practice-audit.html" class="related-card">
-          <div class="related-tag">Pillar 05</div>
-          <div class="related-title">Explore Practice Audit &rarr;</div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <span class="display-title" style="display: block; font-size: 24px; font-weight: 800; margin-bottom: 10px;">UMEED CARE</span>
-          <p style="font-size: 13px; color: var(--lavender); margin-bottom: 12px;">
-            Behavioral Health &amp; Outpatient Medical Billing Solutions founded on 20+ years of clinical experience.
-          </p>
-          <p style="font-size: 13px; font-weight: 600;">
-            &#9993; <a href="mailto:info@umeed-care.com" style="text-decoration: underline;">info@umeed-care.com</a>
-          </p>
-        </div>
-
-        <div>
-          <h4>RCM Services</h4>
-          <ul>
-            <li><a href="front-office.html">Front Office Management</a></li>
-            <li><a href="medical-billing.html">Medical Billing</a></li>
-            <li><a href="medical-coding.html">Medical Coding</a></li>
-            <li><a href="credentialing.html">Credentialing / Enrollment</a></li>
-            <li><a href="practice-audit.html">Practice Audit</a></li>
-            <li><a href="reports.html">Reports &amp; Analytics</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="index.html#about">About UMEED Care</a></li>
-            <li><a href="index.html#pricing">Competitive Pricing</a></li>
-            <li><a href="index.html#team">Leadership &amp; Team</a></li>
-            <li><a href="index.html#faq">Billing FAQs</a></li>
-            <li><a href="#consultation">Schedule Free Consultation</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Headquarters</h4>
-          <p style="font-size: 13px; color: var(--lavender); line-height: 1.7;">
-            Timonium, Maryland, USA<br />
-            Serving Behavioral Health &amp; Outpatient Practices Nationwide<br />
-            <a href="mailto:info@umeed-care.com" style="color: var(--white); font-weight: 600; text-decoration: underline;">info@umeed-care.com</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; 2026 UMEED Care &amp; Billing Solutions. All rights reserved.</span>
-        <span>HIPAA-Compliant Medical Billing &amp; Revenue Cycle Management</span>
-      </div>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 UMEED Care &amp; Billing Solutions • Timonium, Maryland</span>
+      <span><a href="index.html">Back to Home</a> • <a href="mailto:info@umeed-care.com">info@umeed-care.com</a></span>
     </div>
   </footer>
 
+  <script>
+    document.querySelectorAll('.service-consult-form').forEach((form) => {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (form.querySelector('[name="website_url"]').value.trim() !== '') return;
+        const fd = new FormData(form);
+        if (!fd.get('fullName') || !fd.get('workEmail')) { alert('Please complete your name and work email.'); return; }
+        const subject = encodeURIComponent(`UMEED Care Inquiry: ${fd.get('serviceInterest')} - ${fd.get('practiceName')}`);
+        const body = encodeURIComponent(`Name: ${fd.get('fullName')}\nPractice: ${fd.get('practiceName')}\nEmail: ${fd.get('workEmail')}\nPhone: ${fd.get('phoneNumber')}\nService: ${fd.get('serviceInterest')}\n\nNotes:\n${fd.get('practiceNotes') || 'N/A'}`);
+        window.location.href = `mailto:info@umeed-care.com?subject=${subject}&body=${body}`;
+      });
+    });
+  </script>
 </body>
 </html>
